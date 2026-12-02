@@ -45,7 +45,6 @@ from dotenv import load_dotenv # Keep this early
 from google import genai
 from google.genai import types
 
-
 # Load environment variables from .env file FIRST.
 load_dotenv()
 
@@ -62,7 +61,6 @@ logging.info(f"Script started at {datetime.now()}")
 # Initialize NLP tools.
 stemmer = PorterStemmer()
 lemmatizer = WordNetLemmatizer()
-
 
 # Download nltk resources
 from nltk.data import find
@@ -185,6 +183,29 @@ if None in (TOPIC_WEIGHTS, KEYWORD_WEIGHTS, OVERRIDES):
     if os.path.exists(LOCKFILE): os.remove(LOCKFILE)
     sys.exit(0)
 
+# --- General Format & Character Helpers ---
+def has_foreign_script(text: str) -> bool:
+    """Rejects non-Latin writing systems (Cyrillic, Arabic, CJK, etc.) generally without hardcoding."""
+    return any(ord(char) > 0x024F and char.isalpha() for char in text)
+
+def has_date_or_day_ticker(text: str) -> bool:
+    """Detects embedded calendar dates, 'Day XYZ' tickers, or 'FILE --' explainers."""
+    cleaned = text.rsplit(' - ', 1)[0].lower()
+    # Live tracker e.g. "Day 1,733:" or "Day 42"
+    if re.search(r'\bday\s+[\d,]+', cleaned):
+        return True
+    # Explicit dates e.g. "Aug 2", "November 23", "24 Oct", "2026"
+    if re.search(r'\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+\d{1,2}\b', cleaned):
+        return True
+    if re.search(r'\b\d{1,2}\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b', cleaned):
+        return True
+    if re.search(r'\b202\d\b', cleaned):
+        return True
+    # Explainer prefixes e.g. "FILE --"
+    if cleaned.startswith("file --") or cleaned.startswith("file:"):
+        return True
+    return False
+
 def normalize(text):
     words = re.findall(r'\b\w+\b', text.lower())
     stemmed = [stemmer.stem(w) for w in words]
@@ -265,11 +286,14 @@ digest_tool_schema = {
             "items": {
                 "type": "object",
                 "properties": {
-                    "topic_name": {"type": "string"},
+                    "topic_name": {
+                        "type": "string",
+                        "description": "MUST exactly match one of the predefined topics passed in topic_weights."
+                    },
                     "selected_article_ids": {"type": "array", "items": {"type": "string"}},
                     "importance_rank": {
                         "type": "integer",
-                        "description": "A numerical rank for the topic's importance (1 is the most important, 2 is second most important, etc.). This field is mandatory."
+                        "description": "Sequential consequence rank: 1 is the most globally or nationally consequential news event, 2 is second most consequential, etc. Mandatory."
                     }
                 },
                 "required": ["topic_name", "selected_article_ids", "importance_rank"]
@@ -304,26 +328,32 @@ def prioritize_with_gemini(candidates_to_send: list, digest_history: list, gemin
 
     prompt = (
         "You are an Advanced News Synthesis Engine. Your function is to act as an expert, hyper-critical news curator. Your single most important mission is to produce a high-signal, non-redundant, and deeply relevant news digest for a user. You must be ruthless in eliminating noise, repetition, and low-quality content.\n\n"
-        f"### Inputs Provided\n1.  **User Preferences:**\n```json\n{json.dumps(pref_data, indent=2)}\n```\n"
-        f"2.  **Candidate Articles:** Each article has a unique `id` for you to reference.\n```json\n{json.dumps(candidates_to_send, indent=2)}\n```\n"
+        f"### Inputs Provided\n1.  **User Preferences (including authorized topics):**\n```json\n{json.dumps(pref_data, indent=2)}\n```\n"
+        f"2.  **Candidate Articles:** Each article has a unique `id` and preliminary topic.\n```json\n{json.dumps(candidates_to_send, indent=2)}\n```\n"
         f"3.  **Digest History:**\n```json\n{json.dumps(digest_history, indent=2)}\n```\n\n"
         "### Core Processing Pipeline (Follow these steps sequentially)\n\n"
-        "**Step 1: Cross-Topic Semantic Clustering & Deduplication (CRITICAL FIRST STEP)**\nFirst, analyze ALL `Candidate Articles`. Your primary task is to identify and group all articles from ALL topics that cover the same core news event. From each cluster, select ONLY ONE article—the one that is the most comprehensive, recent, objective, and authoritative. Discard all other articles in that cluster immediately.\n\n"
-        "**Step 2: History-Based Filtering**\nNow, take your deduplicated list of 'champion' articles. Compare each one against the `Digest History`. If any of your champion articles reports on the exact same event that has already been sent, DISCARD it.\n\n"
-        "**Step 3: Rigorous Relevance & Quality Filtering**\nFor the remaining, unique, and new articles, apply the following strict filtering criteria with full force:\n"
+        "**Step 1: Cross-Topic Semantic Clustering & Deduplication (CRITICAL FIRST STEP)**\n"
+        "Analyze ALL `Candidate Articles`. Identify and group all articles from ALL topics that cover the same core news event (e.g. an aviation crash, a legal indictment, a policy announcement covered across outlets). Across all topics, select ONLY ONE champion article for that entire event. Discard all other articles in that cluster immediately.\n\n"
+        "**Step 2: History-Based Filtering**\n"
+        "Compare each candidate against `Digest History`. If any article covers the exact same event that has already been published in recent digests, DISCARD it.\n\n"
+        "**Step 3: Rigorous Relevance & Quality Filtering**\n"
+        "For the remaining articles, apply the following strict criteria:\n"
         f"*   **Output Limits:** Adhere strictly to a maximum of **{MAX_TOPICS} topics** and **{MAX_ARTICLES_PER_TOPIC} headlines** per topic.\n"
-        "*   **Audience Focus (CRITICAL):** The digest is for a **US-specific audience**. AGGRESSIVELY REJECT articles about local or regional events outside the United States that have no significant impact on a US audience (e.g., local elections in other countries, regional crime stories, municipal news). Retain international news only if it has a clear and significant impact on US interests, politics, or the economy.\n"
-        "*   **Headline Informativeness (CRITICAL):** Prioritize headlines that are self-contained statements of fact. AGGRESSIVELY REJECT or heavily down-rank 'content-free' headlines. This includes:\n"
-        "    *   **Vague Teasers:** Headlines that require a click to understand the basic story (e.g., 'Here's what experts are saying about the economy').\n"
-        "    *   **Unanswered Questions:** Headlines phrased as questions without providing the answer (e.g., 'Will the new law pass?').\n"
-        "    *   **Simple Topic Labels:** Headlines that just name a subject without reporting an event (e.g., 'A Look at the Housing Market').\n"
-        "    *   **Instead, select headlines that deliver the core news directly.** For example, prefer 'Federal Reserve Holds Interest Rates Steady Amid Inflation Concerns' over 'What Will the Federal Reserve Do Next?'.\n"
-        "*   **Content Quality & Style (CRITICAL):** AGGRESSIVELY AVOID AND REJECT headlines that are: Sensationalist, celebrity gossip, clickbait, primarily opinion/op-ed pieces, or resemble 'hot stock tips'. Focus on content-rich, factual, objective reporting.\n\n"
-        "**Step 4: Final Selection and Ranking**\nFrom the fully filtered and vetted pool of articles, make your final selection. **For each topic you select, you must assign a numerical `importance_rank`, where 1 is the most significant topic.**\n\n"
+        "*   **Strict Topic Names:** You may ONLY use topic names that are explicitly present as keys in `topic_weights`. Do NOT rename, rephrase, or invent new topic names.\n"
+        "*   **True Semantic Alignment (CRITICAL):** Use deep contextual understanding to ensure the headline is genuinely and directly about the intended meaning of the topic:\n"
+        "    *   *Homonyms & Entities:* Disambiguate entities (e.g., Apple Inc. vs Apple Valley municipal news; natural disaster Hurricanes vs sports teams; Large Hadron Collider vs generic vehicle collisions).\n"
+        "    *   *Incidental Mentions:* Reject headlines that only mention a topic in passing or as a tangential keyword.\n"
+        "*   **No Negated Event Claims:** If a headline states that an event did NOT happen (e.g. 'FAA communications failure NOT caused by cyberattack', 'No evidence of hacking'), DO NOT categorize or select it under that event topic (e.g. Cyberattack). Absence or denial of an event is not news of that event.\n"
+        "*   **US-Centric Perspective (CRITICAL):** The digest is for a **US-specific audience**. General topics like 'Corruption', 'Government', 'Economy', or 'Education' MUST refer to events occurring in or directly impacting the United States. AGGRESSIVELY REJECT regional or municipal stories from other nations that have no significant impact on a US audience.\n"
+        "*   **No Basic Explainers or Evergreen Content:** AGGRESSIVELY REJECT civics guides, educational explainers, FAQs, and background summaries (e.g., 'Election Day: Government branches explained', 'What is...', 'Everything to know'). Accept only fresh reporting on current news events.\n"
+        "*   **Headline Informativeness & Tone:** Prioritize self-contained statements of fact. Reject vague clickbait teasers, unanswered questions, and opinion/op-ed pieces.\n\n"
+        "**Step 4: Consequential Ranking**\n"
+        "From the filtered articles, assign a sequential numerical `importance_rank` (where 1 is the most consequential story to national security, economy, geopolitical stability, or public governance, 2 is next, etc.).\n\n"
         "### Final Output\n"
-        "Based on this rigorous process, provide your final, curated selection using the 'format_digest_selection' tool. "
-        "You must populate the mandatory `importance_rank` for every topic and return the unique `id` of each selected article."
+        "Provide your curated selection using the 'format_digest_selection' tool. Ensure all topic names match configured topic keys and return the unique `id` of each selected article."
     )
+
+    valid_topics_lookup = {k.lower(): k for k in topic_weights.keys()}
 
     for attempt in range(3):
         try:
@@ -349,12 +379,14 @@ def prioritize_with_gemini(candidates_to_send: list, digest_history: list, gemin
                         entries = args.get("selected_digest_entries", [])
                         results = []
                         for e in entries:
-                            topic = e.get("topic_name")
+                            raw_topic = e.get("topic_name", "")
+                            canonical_topic = valid_topics_lookup.get(raw_topic.lower())
                             rank = e.get("importance_rank", 99)
                             aids = [str(aid) for aid in e.get("selected_article_ids", [])]
-                            if topic and aids:
-                                results.append((int(rank), topic.strip(), aids))
-                        results.sort()
+                            # Validate topic exists in config sheet
+                            if canonical_topic and aids:
+                                results.append((int(rank), canonical_topic, aids))
+                        results.sort(key=lambda x: x[0])
                         return results
 
             # Fallback check through candidates
@@ -366,12 +398,13 @@ def prioritize_with_gemini(candidates_to_send: list, digest_history: list, gemin
                             entries = part.function_call.args.get("selected_digest_entries", [])
                             results = []
                             for e in entries:
-                                topic = e.get("topic_name")
+                                raw_topic = e.get("topic_name", "")
+                                canonical_topic = valid_topics_lookup.get(raw_topic.lower())
                                 rank = e.get("importance_rank", 99)
                                 aids = [str(aid) for aid in e.get("selected_article_ids", [])]
-                                if topic and aids:
-                                    results.append((int(rank), topic.strip(), aids))
-                            results.sort()
+                                if canonical_topic and aids:
+                                    results.append((int(rank), canonical_topic, aids))
+                            results.sort(key=lambda x: x[0])
                             return results
 
             logging.warning("Gemini returned a response, but no function_calls were detected.")
@@ -427,20 +460,38 @@ def main():
             time.sleep(random.uniform(1.5, 3.0)) 
 
             for article in articles_for_batch:
-                title, norm_art_title = article['title'], normalize(article['title'])
+                title = article['title']
+
+                # Reject non-Latin characters, dates in title, live trackers, and file markers
+                if has_foreign_script(title) or has_date_or_day_ticker(title):
+                    continue
                 
                 # Check history & bans
-                if is_in_history(title, history, MATCH_THRESHOLD) or contains_banned_keyword(title, banned_terms): continue
+                if is_in_history(title, history, MATCH_THRESHOLD) or contains_banned_keyword(title, banned_terms):
+                    continue
                 
-                # Robust Attribution Logic
+                # Candidate Topic Attribution
+                norm_art_title = normalize(title)
                 best_topic, highest_w = None, -1
                 for topic in batch:
                     norm_topic = normalize(topic)
-                    if norm_topic in norm_art_title or any(word in norm_art_title for word in norm_topic.split() if len(word) > 3):
+                    topic_words = norm_topic.split()
+                    
+                    # For multi-word topics, all words or the full phrase must appear
+                    # For single-word topics, the word must appear
+                    if len(topic_words) > 1:
+                        matches = (norm_topic in norm_art_title) or all(w in norm_art_title.split() for w in topic_words)
+                    else:
+                        matches = norm_topic in norm_art_title.split()
+
+                    if matches:
                         weight = TOPIC_WEIGHTS.get(topic, 0)
-                        if weight > highest_w: highest_w, best_topic = weight, topic
+                        if weight > highest_w:
+                            highest_w, best_topic = weight, topic
                 
-                if not best_topic: best_topic = max(batch, key=lambda t: TOPIC_WEIGHTS.get(t, 0))
+                # FIX: Discard articles that do not legitimately match any topic in this batch
+                if not best_topic:
+                    continue
                 
                 # Assign ID for exact prompt logic
                 aid = f"art_{article_counter:03d}"
@@ -467,7 +518,7 @@ def main():
 
         if not ranked_topics_from_gemini: return
         
-        # --- RECONSTRUCT DIGEST WITH IDs ---
+        # --- RECONSTRUCT DIGEST WITH IDs (SORTED BY CONSEQUENCE) ---
         final_digest_to_email = {}
         seen_ids = set()
         for rank, topic, aids in ranked_topics_from_gemini[:MAX_TOPICS]:
@@ -487,11 +538,9 @@ def main():
         
         html_body_parts = ["<h2>Your News Digest</h2>"]
         for topic, articles in final_digest_to_email.items():
-            # Reduced margin-bottom to bring the headline closer to the topic line
             section = f'<h3 style="margin-top: 20px; margin-bottom: 4px;">{html.escape(topic)}</h3>'
             for art in articles:
                 date_str = to_user_timezone(parsedate_to_datetime(art["pubDate"])).strftime("%a, %d %b %Y %I:%M %p")
-                # Reduced margin-top on the paragraph to match
                 section += f'<p style="margin-top: 4px; margin-bottom: 12px;">📰 <a href="{art["link"]}">{html.escape(art["title"])}</a><br><small>📅 {date_str}</small></p>'
             html_body_parts.append(section)
         
