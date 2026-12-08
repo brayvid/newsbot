@@ -561,6 +561,10 @@
     {
       "title": "Affordability Meets the Resistance - New York Magazine",
       "pubDate": "Wed, 02 Dec 2026 11:00:44 GMT"
+    },
+    {
+      "title": "Americans across party lines hope new Congress will address affordability \u2013 poll - The Guardian",
+      "pubDate": "Tue, 08 Dec 2026 11:02:00 GMT"
     }
   ],
   "Florida": [
@@ -627,6 +631,10 @@
     {
       "title": "\u2018They will try anything\u2019: China\u2019s expanding spy network across California - Los Angeles Times",
       "pubDate": "Thu, 12 Nov 2026 14:33:00 GMT"
+    },
+    {
+      "title": "California state senator proposes AI oversight bill focused on safety and transparency - ABC7 Los Angeles",
+      "pubDate": "Tue, 08 Dec 2026 06:58:01 GMT"
     }
   ],
   "Protests": [
@@ -931,6 +939,10 @@
     {
       "title": "Quake Traced to a Fault Deep Below Mars\u2019s Largest Canyon - Eos",
       "pubDate": "Fri, 20 Nov 2026 14:11:45 GMT"
+    },
+    {
+      "title": "Rare 4.1-Billion-Year-Old Meteorite Reveals a Surprisingly Earth-Like Mars - SciTechDaily",
+      "pubDate": "Tue, 08 Dec 2026 11:21:40 GMT"
     }
   ],
   "Ro Khanna": [
@@ -2019,6 +2031,10 @@
     {
       "title": "China finalizes blockchain digital identity rules, effective March 1, 2027 - Cryptonews",
       "pubDate": "Sat, 28 Nov 2026 09:01:33 GMT"
+    },
+    {
+      "title": "Binance Commits $10 Million to Post-Quantum Blockchain Security Program and Cold Wallet Migration - Quantum Computing Report",
+      "pubDate": "Tue, 08 Dec 2026 05:38:52 GMT"
     }
   ],
   "World Economy": [
@@ -2179,6 +2195,24 @@
     {
       "title": "Protecting Cultural Creations From \u201cThe Largest Theft of Labor in Human History\u201d - Issues in Science and Technology",
       "pubDate": "Mon, 07 Dec 2026 12:19:35 GMT"
+    }
+  ],
+  "Cloud Computing": [
+    {
+      "title": "Amazon, Microsoft Face Tougher EU Rules For Cloud Computing Services - NDTV",
+      "pubDate": "Tue, 08 Dec 2026 09:10:30 GMT"
+    }
+  ],
+  "Satya Nadella": [
+    {
+      "title": "Satya Nadella says not every AI task deserves a datacenter genius - PPC Land",
+      "pubDate": "Tue, 08 Dec 2026 01:10:57 GMT"
+    }
+  ],
+  "Blue Origin": [
+    {
+      "title": "Jeff Bezos\u2019 Blue Origin raises $10B+ in first outside funding round - SiliconANGLE",
+      "pubDate": "Tue, 08 Dec 2026 00:02:00 GMT"
     }
   ]
 }
