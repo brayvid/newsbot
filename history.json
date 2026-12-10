@@ -61,6 +61,10 @@
     {
       "title": "US House set to consider defense bill with new China chip restrictions - Reuters",
       "pubDate": "Wed, 09 Dec 2026 08:30:51 GMT"
+    },
+    {
+      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips - CNBC",
+      "pubDate": "Thu, 10 Dec 2026 06:46:01 GMT"
     }
   ],
   "AI Safety": [
@@ -387,6 +391,10 @@
     {
       "title": "Justice Dept. served Nvidia subpoenas related to Megaspeed, formerly run by Alice Huang - NBC News",
       "pubDate": "Wed, 02 Dec 2026 16:37:00 GMT"
+    },
+    {
+      "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
+      "pubDate": "Thu, 10 Dec 2026 09:28:58 GMT"
     }
   ],
   "US Congress": [
@@ -465,6 +473,10 @@
     {
       "title": "After Palantir Holiday Party, Pioneer Works Art Venue Faces Backlash - The New York Times",
       "pubDate": "Wed, 09 Dec 2026 01:43:38 GMT"
+    },
+    {
+      "title": "Inside the Gulf\u2019s answer to Palantir - TBIJ",
+      "pubDate": "Thu, 10 Dec 2026 06:08:20 GMT"
     }
   ],
   "European Union": [
@@ -1183,6 +1195,10 @@
     {
       "title": "Could US Marines sustain a war with China? Officers warn of Pacific weaknesses - South China Morning Post",
       "pubDate": "Tue, 10 Nov 2026 10:00:11 GMT"
+    },
+    {
+      "title": "U.S. Marines with Lima Company, 3rd Battalion, 4th Marine Regiment, conduct VBSS training during Unit Deployment Program 27.1 - DVIDS",
+      "pubDate": "Thu, 10 Dec 2026 06:12:00 GMT"
     }
   ],
   "AI Agents": [
@@ -1939,6 +1955,10 @@
     {
       "title": "Nvidia brings 200,000 GPUs to Israel in $20 billion AI infrastructure push - www.calcalistech.com",
       "pubDate": "Mon, 30 Nov 2026 17:31:00 GMT"
+    },
+    {
+      "title": "Amazon Wants to Sell Its GPUs and Rent Them Back. Read the Fine Print - HackerNoon",
+      "pubDate": "Thu, 10 Dec 2026 01:40:59 GMT"
     }
   ],
   "Mark Cuban": [
@@ -2261,6 +2281,10 @@
     {
       "title": "Jeff Bezos\u2019 Blue Origin raises $10B+ in first outside funding round - SiliconANGLE",
       "pubDate": "Tue, 08 Dec 2026 00:02:00 GMT"
+    },
+    {
+      "title": "Blue Origin Tests 250-Foot Lift Rig for New Glenn - shattered.io",
+      "pubDate": "Thu, 10 Dec 2026 10:35:20 GMT"
     }
   ],
   "Encryption": [
@@ -2279,6 +2303,12 @@
     {
       "title": "PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership - The Quantum Insider",
       "pubDate": "Wed, 09 Dec 2026 15:28:52 GMT"
+    }
+  ],
+  "Cybersecurity": [
+    {
+      "title": "Blanche says FBI Director Patel discussed cybersecurity issues during surprise Russia trip - Politico",
+      "pubDate": "Thu, 10 Dec 2026 01:36:00 GMT"
     }
   ]
 }
