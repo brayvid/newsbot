@@ -1,10 +1,6 @@
 {
   "Israel": [
     {
-      "title": "The US election showed growing frustration with Israel on both sides of the aisle - AP News",
-      "pubDate": "Sat, 07 Nov 2026 07:55:00 GMT"
-    },
-    {
       "title": "Israel kills second Hamas internal security chief in two days in IDF strike - The Jerusalem Post",
       "pubDate": "Wed, 25 Nov 2026 14:14:01 GMT"
     },
@@ -55,10 +51,6 @@
   ],
   "China": [
     {
-      "title": "Is China getting faster at integrating new nuclear missiles into its forces? - South China Morning Post",
-      "pubDate": "Sun, 08 Nov 2026 13:00:24 GMT"
-    },
-    {
       "title": "How Nvidia Chips Ended Up Within Reach of China\u2019s Military - The New York Times",
       "pubDate": "Thu, 19 Nov 2026 04:13:05 GMT"
     },
@@ -73,18 +65,8 @@
   ],
   "AI Safety": [
     {
-      "title": "European Commission picks Capgemini-led consortium for AI Safety contract - Telecompaper",
-      "pubDate": "Fri, 06 Nov 2026 09:50:57 GMT"
-    },
-    {
       "title": "With Becerra in the wings, Newsom moves to speed up new AI safety rules - CalMatters",
       "pubDate": "Wed, 02 Dec 2026 01:17:09 GMT"
-    }
-  ],
-  "US Economy": [
-    {
-      "title": "US economy added 165,000 jobs in October, showing surprising strength - Anchorage Daily News",
-      "pubDate": "Sat, 07 Nov 2026 11:19:22 GMT"
     }
   ],
   "OpenAI": [
@@ -128,10 +110,6 @@
     }
   ],
   "Climate Change": [
-    {
-      "title": "Leaders gather in Turkey for U.N. climate summit after a disastrous year of extreme weather - NBC News",
-      "pubDate": "Mon, 09 Nov 2026 09:48:24 GMT"
-    },
     {
       "title": "Climate talks in overtime as nations wrestle with response to worsening global warming - PBS",
       "pubDate": "Sat, 21 Nov 2026 17:03:39 GMT"
@@ -189,18 +167,8 @@
   ],
   "Terrorism": [
     {
-      "title": "6 Killed, at least 16 Injured in Krakow Mass Shooting as Police Investigate Far-Right Terrorism Motive - The Media Line",
-      "pubDate": "Sun, 08 Nov 2026 10:04:53 GMT"
-    },
-    {
       "title": "Is the Risk of Iranian Retaliatory Terrorism Worth It?: News Article - Independent Institute",
       "pubDate": "Thu, 26 Nov 2026 00:14:54 GMT"
-    }
-  ],
-  "Quantum Computing": [
-    {
-      "title": "Florida Atlantic\u2019s CA-AI Receives $3M to Build Florida\u2019s Quantum-Ready Workforce - Florida Atlantic University",
-      "pubDate": "Wed, 11 Nov 2026 11:15:00 GMT"
     }
   ],
   "Elon Musk": [
@@ -211,10 +179,6 @@
   ],
   "NASA": [
     {
-      "title": "Nasa Confirms Plans For Nuclear-Powered Moon Mission In 2028 - NucNet",
-      "pubDate": "Wed, 11 Nov 2026 09:10:13 GMT"
-    },
-    {
       "title": "NASA\u2019s Voyager 1 hits record one light-day distance, 50 years after launch - Al Jazeera",
       "pubDate": "Thu, 19 Nov 2026 08:51:20 GMT"
     },
@@ -224,14 +188,6 @@
     }
   ],
   "Cyberattack": [
-    {
-      "title": "Japan deploys AI, specialist teams to counter cyberattack wave - South China Morning Post",
-      "pubDate": "Fri, 06 Nov 2026 09:37:42 GMT"
-    },
-    {
-      "title": "Meloni Blames Pro-Russian Hackers for Cyberattack on Minister - Bloomberg.com",
-      "pubDate": "Sat, 07 Nov 2026 12:09:31 GMT"
-    },
     {
       "title": "Cyberattack hits 178 major global brands, exposing visitors to data theft - Anadolu Ajans\u0131",
       "pubDate": "Tue, 17 Nov 2026 08:44:18 GMT"
@@ -248,14 +204,6 @@
     }
   ],
   "Middle East": [
-    {
-      "title": "The Middle East is developing fast. How does it ensure its culture isn\u2019t left behind? - CNN",
-      "pubDate": "Thu, 05 Nov 2026 10:34:37 GMT"
-    },
-    {
-      "title": "Trump discusses Middle East de-escalation with Qatar\u2019s emir - Spectrum News",
-      "pubDate": "Fri, 06 Nov 2026 14:28:00 GMT"
-    },
     {
       "title": "Morning update - Middle East Eye",
       "pubDate": "Sat, 14 Nov 2026 07:44:00 GMT"
@@ -276,10 +224,6 @@
     }
   ],
   "Civil Rights": [
-    {
-      "title": "Justice Clarence Thomas will teach civil rights at UT. Here\u2019s the irony. - Houston Chronicle",
-      "pubDate": "Wed, 11 Nov 2026 12:10:31 GMT"
-    },
     {
       "title": "Civil Rights and Women\u2019s Groups Unite to Condemn Trump\u2019s Treatment of Black Women Leaders - The Root",
       "pubDate": "Wed, 18 Nov 2026 15:33:31 GMT"
@@ -335,10 +279,6 @@
   ],
   "Infrastructure": [
     {
-      "title": "Gaza\u2019s infrastructure collapse leaves residents defenceless against floods - Al Jazeera",
-      "pubDate": "Wed, 11 Nov 2026 10:41:43 GMT"
-    },
-    {
       "title": "\u2018It\u2019s not fine\u2019: Massive tech failures fuel alarm about critical U.S. infrastructure, AI - Los Angeles Times",
       "pubDate": "Wed, 18 Nov 2026 14:35:02 GMT"
     },
@@ -389,14 +329,6 @@
   ],
   "NVIDIA": [
     {
-      "title": "Amazon and Google Could Outperform Nvidia as AI Trade Enters New Phase, Says Joseph Carlson - Yahoo Finance",
-      "pubDate": "Thu, 05 Nov 2026 15:15:08 GMT"
-    },
-    {
-      "title": "Scoop: Commerce Department received national security warning on Nvidia CEO affair - Axios",
-      "pubDate": "Wed, 11 Nov 2026 00:00:21 GMT"
-    },
-    {
       "title": "Jensen Huang's return to Nvidia sparks bipartisan backlash on Capitol Hill - Axios",
       "pubDate": "Tue, 24 Nov 2026 06:02:07 GMT"
     },
@@ -413,21 +345,7 @@
       "pubDate": "Thu, 10 Dec 2026 09:28:58 GMT"
     }
   ],
-  "US Congress": [
-    {
-      "title": "Zelenskiy Urges U.S. Congress for More Support After Russian Drone and Missile Attacks on Kyiv - NewsCord",
-      "pubDate": "Sun, 08 Nov 2026 11:19:37 GMT"
-    }
-  ],
   "Europe": [
-    {
-      "title": "Bomb threats disrupt flights across Europe for the second time. Here\u2019s what we know - CNBC",
-      "pubDate": "Thu, 05 Nov 2026 15:26:06 GMT"
-    },
-    {
-      "title": "From supermarket fridges to passenger flights, a wave of threats is testing Europe's defenses - CNBC",
-      "pubDate": "Mon, 09 Nov 2026 05:00:01 GMT"
-    },
     {
       "title": "After Cyberattacks and Bomb Threats Hit Europe, Survivalism Goes Mainstream - The New York Times",
       "pubDate": "Thu, 26 Nov 2026 10:02:53 GMT"
@@ -438,14 +356,6 @@
     }
   ],
   "Bitcoin": [
-    {
-      "title": "Trump Media moves $342 million in bitcoin to Crypto.com, blockchain data show - CoinDesk",
-      "pubDate": "Thu, 05 Nov 2026 04:11:00 GMT"
-    },
-    {
-      "title": "Bitcoin Selloff Eases as Investors Explore Cautious Recovery - Bloomberg.com",
-      "pubDate": "Fri, 06 Nov 2026 21:36:25 GMT"
-    },
     {
       "title": "Strategy, the World\u2019s Biggest Corporate Bitcoin Holder, to Be Dropped From MSCI Indexes - WSJ",
       "pubDate": "Thu, 12 Nov 2026 09:44:00 GMT"
@@ -468,10 +378,6 @@
     }
   ],
   "US Senate": [
-    {
-      "title": "Senior Republican on US Senate banking panel calls on Nvidia CEO Huang to resign - Reuters",
-      "pubDate": "Wed, 11 Nov 2026 03:43:00 GMT"
-    },
     {
       "title": "Nvidia\u2019s Jensen Huang to face the US Senate: What to know, what\u2019s at stake - Al Jazeera",
       "pubDate": "Thu, 03 Dec 2026 08:59:57 GMT"
@@ -509,10 +415,6 @@
   ],
   "Iran War": [
     {
-      "title": "Watch How the Iran War Is Making Alaskans Both Richer and Poorer - Bloomberg.com",
-      "pubDate": "Sat, 07 Nov 2026 15:08:53 GMT"
-    },
-    {
       "title": "Strait of Hormuz attacks have increased to highest level since Iran war began - ABC News - Breaking News, Latest News and Videos",
       "pubDate": "Sat, 21 Nov 2026 11:15:00 GMT"
     }
@@ -545,23 +447,11 @@
   ],
   "Elections": [
     {
-      "title": "Midterm Elections Live Updates: Democrats Project Power as G.O.P. Reels in a Reordered Washington - The New York Times",
-      "pubDate": "Fri, 06 Nov 2026 08:30:00 GMT"
-    },
-    {
-      "title": "Risk of Iran war escalation remains high despite Democratic sweep in U.S. midterm elections - CNBC",
-      "pubDate": "Sat, 07 Nov 2026 13:03:12 GMT"
-    },
-    {
       "title": "Inside a Midterm Elections \u2018War Room\u2019 - Progressive.org",
       "pubDate": "Fri, 04 Dec 2026 00:34:36 GMT"
     }
   ],
   "United States": [
-    {
-      "title": "Philadelphia once again poorest big city in the United States, census data shows - 6abc Philadelphia",
-      "pubDate": "Thu, 05 Nov 2026 11:48:38 GMT"
-    },
     {
       "title": "The SS United States takes its final voyage to the bottom of the Gulf of Mexico - NPR",
       "pubDate": "Thu, 12 Nov 2026 16:20:04 GMT"
@@ -571,27 +461,7 @@
       "pubDate": "Fri, 13 Nov 2026 11:15:00 GMT"
     }
   ],
-  "Renewable Energy": [
-    {
-      "title": "China boasts world's largest renewable energy system: report - CGTN",
-      "pubDate": "Sun, 08 Nov 2026 06:09:06 GMT"
-    }
-  ],
-  "Nuclear Fusion": [
-    {
-      "title": "U.S. Department of Energy announces $5B loan to boost nuclear power, including in Clinton - WEEK | 25 News Now",
-      "pubDate": "Fri, 06 Nov 2026 04:25:00 GMT"
-    }
-  ],
   "Meta": [
-    {
-      "title": "Exclusive: Meta buys AI startup and joins race to own coding in show of outsized ambition - Axios",
-      "pubDate": "Thu, 05 Nov 2026 09:36:54 GMT"
-    },
-    {
-      "title": "Snap, Meta, Google Face Child Safety Lawsuits as AI Expands - The Tech Buzz",
-      "pubDate": "Sat, 07 Nov 2026 12:35:34 GMT"
-    },
     {
       "title": "Meta\u2019s Muse Puts Britain\u2019s Banks on the Offensive Over AI Agents - Yahoo! Finance Canada",
       "pubDate": "Sat, 05 Dec 2026 12:15:00 GMT"
@@ -621,10 +491,6 @@
   ],
   "Florida": [
     {
-      "title": "GOP\u2019s hold on Florida could chart the future of data centers - Politico",
-      "pubDate": "Tue, 10 Nov 2026 10:00:00 GMT"
-    },
-    {
       "title": "SS United States sinks off Florida's Gulf Coast, will become world's largest artificial reef - CBS News",
       "pubDate": "Thu, 12 Nov 2026 00:04:00 GMT"
     },
@@ -652,10 +518,6 @@
     }
   ],
   "Japan": [
-    {
-      "title": "Japan announces emergency cybersecurity package following a wave of attacks - AP News",
-      "pubDate": "Fri, 06 Nov 2026 14:32:00 GMT"
-    },
     {
       "title": "Fuel removal at Fukushima No. 2 reactor proceeding smoothly - The Japan Times",
       "pubDate": "Sun, 15 Nov 2026 00:28:00 GMT"
@@ -703,14 +565,6 @@
   ],
   "Protests": [
     {
-      "title": "Activists breach Microsoft data centre construction site as protests spread in Europe - Reuters",
-      "pubDate": "Fri, 06 Nov 2026 17:28:19 GMT"
-    },
-    {
-      "title": "Another Day of Protests Is Planned in France\u2019s Autumn of Discontent - The New York Times",
-      "pubDate": "Sat, 07 Nov 2026 05:01:04 GMT"
-    },
-    {
       "title": "Protests held across Europe over wages, services, high living costs - Al Jazeera",
       "pubDate": "Fri, 20 Nov 2026 17:37:41 GMT"
     },
@@ -727,35 +581,13 @@
       "pubDate": "Wed, 09 Dec 2026 08:50:36 GMT"
     }
   ],
-  "Physics": [
-    {
-      "title": "Quantum Tools Could Unlock Real-time Dynamics In High-energy Nuclear Physics - Quantum Zeitgeist",
-      "pubDate": "Sat, 07 Nov 2026 10:01:02 GMT"
-    },
-    {
-      "title": "On Physics: Taming quantum chaos, one scoop at a time - Aspen Daily News",
-      "pubDate": "Sun, 08 Nov 2026 10:06:37 GMT"
-    }
-  ],
   "Apple": [
-    {
-      "title": "We found 14 early Black Friday Apple deals: Grab AirPods and MacBooks on sale - Mashable",
-      "pubDate": "Sat, 07 Nov 2026 10:09:59 GMT"
-    },
-    {
-      "title": "Eric Chen Su charged with murder after slamming into back of car at nearly 100 mph killing toddler Riley Howard near Apple HQ - ABC7 Bay Area",
-      "pubDate": "Wed, 11 Nov 2026 09:31:29 GMT"
-    },
     {
       "title": "Apple Intelligence, decoded: How to make sense of Apple\u2019s confusing AI lineup - Fast Company",
       "pubDate": "Sat, 21 Nov 2026 10:07:19 GMT"
     }
   ],
   "Tesla": [
-    {
-      "title": "Tesla to wind down Cybertruck production at Texas factory as it struggles to win appeal - Reuters",
-      "pubDate": "Fri, 06 Nov 2026 07:04:00 GMT"
-    },
     {
       "title": "California Judge Likely to Rule Against Tesla in Racism Case - The New York Times",
       "pubDate": "Fri, 04 Dec 2026 16:34:46 GMT"
@@ -766,10 +598,6 @@
     }
   ],
   "Business": [
-    {
-      "title": "B20 Summit Opens in Washington, Bringing Global Business Leaders to Accelerate Growth - U.S. Chamber of Commerce",
-      "pubDate": "Tue, 10 Nov 2026 04:41:27 GMT"
-    },
     {
       "title": "Anthropic's IPO is set to create a new class of tech billionaires. See who stands to gain the most. - Business Insider",
       "pubDate": "Thu, 19 Nov 2026 10:00:00 GMT"
@@ -785,10 +613,6 @@
   ],
   "Violence": [
     {
-      "title": "Is settler violence Israeli policy or extremism \u2014 and would a new leader bring change? - The Washington Post",
-      "pubDate": "Sun, 08 Nov 2026 17:32:29 GMT"
-    },
-    {
       "title": "After 6 shootings in 3 days, here's how Durham's new violence reduction plan would work - ABC11 News",
       "pubDate": "Fri, 20 Nov 2026 23:53:42 GMT"
     },
@@ -803,29 +627,11 @@
   ],
   "Strait of Hormuz": [
     {
-      "title": "Iran's IRGC says two tankers and tugboat caught fire in Strait of Hormuz - Reuters",
-      "pubDate": "Thu, 05 Nov 2026 04:21:00 GMT"
-    },
-    {
       "title": "Iran\u2019s Revolutionary Guard says 2 oil tankers exploded in Strait of Hormuz - Anadolu Ajans\u0131",
       "pubDate": "Thu, 12 Nov 2026 08:54:05 GMT"
     }
   ],
-  "Robotics": [
-    {
-      "title": "SoftBank, ABB explore China carve-out to salvage robotics deal, Bloomberg News reports - Reuters",
-      "pubDate": "Sat, 07 Nov 2026 09:55:43 GMT"
-    }
-  ],
   "Layoffs": [
-    {
-      "title": "Mets Regional Network Hit With Massive Cutbacks, Layoffs - Yahoo Sports",
-      "pubDate": "Sat, 07 Nov 2026 13:05:29 GMT"
-    },
-    {
-      "title": "Mets Morning News: Current and former SNY employees react to mass layoffs - Yahoo Sports",
-      "pubDate": "Sun, 08 Nov 2026 15:00:00 GMT"
-    },
     {
       "title": "Is AI Behind Disney\u2019s Layoffs? Here\u2019s How the Company Is Actually Using It - Disney Food Blog",
       "pubDate": "Thu, 26 Nov 2026 17:12:31 GMT"
@@ -875,10 +681,6 @@
   ],
   "IBM": [
     {
-      "title": "IBM, AMD Mix Quantum and AI at U.S. National Lab - EE Times",
-      "pubDate": "Fri, 06 Nov 2026 14:12:25 GMT"
-    },
-    {
       "title": "IBM and Microsoft's Imagine Enterprise starts with more than 6,000 pre-built AI agents and assets - MarketScale",
       "pubDate": "Sun, 15 Nov 2026 11:28:00 GMT"
     },
@@ -899,28 +701,8 @@
   ],
   "Texas": [
     {
-      "title": "Central Texas healthcare is booming. What\u2019s missing? - Austin American-Statesman",
-      "pubDate": "Mon, 09 Nov 2026 11:07:02 GMT"
-    },
-    {
       "title": "Democrat who won Texas House District 93 ruled ineligible to serve over past felony conviction - FOX 4 News Dallas-Fort Worth",
       "pubDate": "Sat, 05 Dec 2026 01:52:49 GMT"
-    }
-  ],
-  "Pollution": [
-    {
-      "title": "November 8, 2026: London among top 10 most polluted cities in the world - IQAir",
-      "pubDate": "Sun, 08 Nov 2026 07:43:51 GMT"
-    },
-    {
-      "title": "Congo residents sue over mine pollution as tests find school air at nearly 3 times WHO limit - The Cool Down",
-      "pubDate": "Sun, 08 Nov 2026 06:20:00 GMT"
-    }
-  ],
-  "India": [
-    {
-      "title": "EXCLUSIVE: India holds Pernod, Diageo Scotch shipments as investigators seek higher tariff - Reuters",
-      "pubDate": "Wed, 11 Nov 2026 06:38:00 GMT"
     }
   ],
   "Corruption": [
@@ -937,17 +719,7 @@
       "pubDate": "Fri, 11 Dec 2026 07:01:45 GMT"
     }
   ],
-  "Privacy": [
-    {
-      "title": "Public safety and privacy - The River Reporter",
-      "pubDate": "Tue, 10 Nov 2026 15:24:55 GMT"
-    }
-  ],
   "Taxes": [
-    {
-      "title": "Big Corporations Dodge Taxes as Pennsylvania Families Pick Up the Tab - Capital & Main",
-      "pubDate": "Mon, 09 Nov 2026 17:46:12 GMT"
-    },
     {
       "title": "Barron\u2019s: Democrats Plan to Attack Income Inequality. Expect New Investment Taxes - Institute on Taxation and Economic Policy",
       "pubDate": "Mon, 30 Nov 2026 17:04:23 GMT"
@@ -966,10 +738,6 @@
     }
   ],
   "Research": [
-    {
-      "title": "A Stanford Study Just Explained When to Use AI for Research\u2014and When Not to - Inc.com",
-      "pubDate": "Mon, 09 Nov 2026 11:03:45 GMT"
-    },
     {
       "title": "Research advances quantum computing that harnesses speed of light - Phys.org",
       "pubDate": "Fri, 13 Nov 2026 03:40:01 GMT"
@@ -999,19 +767,11 @@
   ],
   "US Army": [
     {
-      "title": "US army announces new task force to disrupt Iran\u2019s supply routes - Anadolu Ajans\u0131",
-      "pubDate": "Sat, 07 Nov 2026 13:57:07 GMT"
-    },
-    {
       "title": "US Army to Execute Fort Hood Shooter Nidal Hasan by Firing Squad - Kurdistan24",
       "pubDate": "Sat, 05 Dec 2026 07:58:00 GMT"
     }
   ],
   "Mars": [
-    {
-      "title": "ESCAPADE on its way to Mars after Earth flybys - SpaceNews",
-      "pubDate": "Tue, 10 Nov 2026 08:01:39 GMT"
-    },
     {
       "title": "Quake Traced to a Fault Deep Below Mars\u2019s Largest Canyon - Eos",
       "pubDate": "Fri, 20 Nov 2026 14:11:45 GMT"
@@ -1021,17 +781,7 @@
       "pubDate": "Tue, 08 Dec 2026 11:21:40 GMT"
     }
   ],
-  "Ro Khanna": [
-    {
-      "title": "Progressives launch effort to urge Rep. Ro Khanna to run for president in 2028 - The Washington Post",
-      "pubDate": "Thu, 05 Nov 2026 17:31:23 GMT"
-    }
-  ],
   "Investment": [
-    {
-      "title": "Commission on U.S. Quantum Primacy Urges Sustained Investment to Turn Quantum Discovery Into American Advantage - The Quantum Insider",
-      "pubDate": "Tue, 10 Nov 2026 15:28:21 GMT"
-    },
     {
       "title": "Airbus to Sell US Space Business to Investment Firm Cerberus - Bloomberg",
       "pubDate": "Tue, 24 Nov 2026 14:50:42 GMT"
@@ -1047,29 +797,17 @@
   ],
   "Internet": [
     {
-      "title": "BBC reveals \u2018Black Sky\u2019 emergency plan for UK if internet goes down in crippling 72-hour cyber attack - The Sun",
-      "pubDate": "Mon, 09 Nov 2026 11:02:00 GMT"
-    },
-    {
       "title": "National Weather Service hit by internet outages, limiting access to weather updates - KRXI2",
       "pubDate": "Sat, 14 Nov 2026 02:25:33 GMT"
     }
   ],
   "Cryptocurrency": [
     {
-      "title": "Greek parliament approves 10% tax on cryptocurrency gains - Reuters",
-      "pubDate": "Thu, 05 Nov 2026 16:00:18 GMT"
-    },
-    {
       "title": "Investigators seize $542K of cryptocurrency in connection with CT resident who fell victim to scam - Hartford Courant",
       "pubDate": "Tue, 17 Nov 2026 10:32:57 GMT"
     }
   ],
   "Kim Jong Un": [
-    {
-      "title": "Kim Jong Un's secret cyber army: How North Korea recruits its elite hackers - The Jerusalem Post",
-      "pubDate": "Fri, 06 Nov 2026 06:01:49 GMT"
-    },
     {
       "title": "Kim Jong-un's top aide visits Russia ahead of US-China-Russia summit - The Korea Herald",
       "pubDate": "Sun, 15 Nov 2026 06:16:09 GMT"
@@ -1122,10 +860,6 @@
     }
   ],
   "NATO": [
-    {
-      "title": "NATO Drafts Deep-Strike Plan to Hit Russian Bases and Supply Lines if Moscow Attacks - The SOFX Report",
-      "pubDate": "Thu, 05 Nov 2026 04:12:06 GMT"
-    },
     {
       "title": "US floated idea of Ukraine swapping land for NATO membership, Zelensky says - CNN",
       "pubDate": "Sat, 14 Nov 2026 13:16:54 GMT"
@@ -1181,33 +915,11 @@
   ],
   "Gavin Newsom": [
     {
-      "title": "Gov. Gavin Newsom Commutes All 548 California Death Sentences - TODAY.com",
-      "pubDate": "Fri, 06 Nov 2026 13:10:33 GMT"
-    },
-    {
-      "title": "California Is Building Thousands of Mental Health Treatment Beds \u2014 Gavin Newsom Says It's Ahead of Schedule - Benzinga",
-      "pubDate": "Tue, 10 Nov 2026 04:17:31 GMT"
-    },
-    {
       "title": "Gavin Newsom Appoints Exec Who Built $1.8 Billion AI-Led Startup to California Film Commission - The Hollywood Reporter",
       "pubDate": "Fri, 11 Dec 2026 15:48:13 GMT"
     }
   ],
-  "Quantum Advantage": [
-    {
-      "title": "Study Maps 24 Problems Where Quantum Computers Could Gain an Edge - The Quantum Insider",
-      "pubDate": "Fri, 06 Nov 2026 15:24:06 GMT"
-    }
-  ],
   "Pope Leo XIV": [
-    {
-      "title": "Pope Leo urges Catholics to pray and fast for vocations - Vatican News",
-      "pubDate": "Sat, 07 Nov 2026 05:51:30 GMT"
-    },
-    {
-      "title": "PHOTOS: Pope Leo XIV in Uruguay - National Catholic Register",
-      "pubDate": "Sun, 08 Nov 2026 03:46:58 GMT"
-    },
     {
       "title": "Pope Leo XIV and the Wealth Gap - Institute for Policy Studies",
       "pubDate": "Thu, 19 Nov 2026 16:04:55 GMT"
@@ -1221,31 +933,13 @@
       "pubDate": "Mon, 07 Dec 2026 11:25:28 GMT"
     }
   ],
-  "Pete Hegseth": [
-    {
-      "title": "Pete Hegseth may take fall for Republicans\u2019 midterm losses, despite Trump support - The Guardian",
-      "pubDate": "Thu, 05 Nov 2026 00:41:00 GMT"
-    }
-  ],
   "US Marines": [
-    {
-      "title": "US Marines head to the Baltic Sea to help NATO mission aimed at protecting European undersea cables from Russian interference - TechRadar",
-      "pubDate": "Fri, 06 Nov 2026 02:15:00 GMT"
-    },
-    {
-      "title": "Could US Marines sustain a war with China? Officers warn of Pacific weaknesses - South China Morning Post",
-      "pubDate": "Tue, 10 Nov 2026 10:00:11 GMT"
-    },
     {
       "title": "U.S. Marines with Lima Company, 3rd Battalion, 4th Marine Regiment, conduct VBSS training during Unit Deployment Program 27.1 - DVIDS",
       "pubDate": "Thu, 10 Dec 2026 06:12:00 GMT"
     }
   ],
   "AI Agents": [
-    {
-      "title": "AI agents test and improve robot code in virtual worlds before deployment - Tech Xplore",
-      "pubDate": "Mon, 09 Nov 2026 14:11:30 GMT"
-    },
     {
       "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access - The Hacker News",
       "pubDate": "Sat, 21 Nov 2026 11:03:00 GMT"
@@ -1267,19 +961,11 @@
   ],
   "Jupiter": [
     {
-      "title": "\u2018Fireballs\u2019 Are Coming As Mars And Jupiter Converge In The Night Sky - Forbes",
-      "pubDate": "Mon, 09 Nov 2026 07:00:00 GMT"
-    },
-    {
       "title": "NASA's Voyager 1 mission forever changed our view of Jupiter (photos) - Live Science",
       "pubDate": "Sun, 15 Nov 2026 11:00:00 GMT"
     }
   ],
   "ETFs": [
-    {
-      "title": "Bitcoin ETFs Bleed $1.28B as 2026 Flows Turn Negative - Yahoo Finance",
-      "pubDate": "Mon, 09 Nov 2026 15:42:00 GMT"
-    },
     {
       "title": "Bitcoin ETFs are now down over $1.5 billion in net outflows for the year - CoinDesk",
       "pubDate": "Fri, 13 Nov 2026 05:45:26 GMT"
@@ -1299,21 +985,7 @@
       "pubDate": "Wed, 25 Nov 2026 16:00:00 GMT"
     }
   ],
-  "Xi Jinping": [
-    {
-      "title": "Xi Jinping's key remarks on building a strong maritime country - CGTN",
-      "pubDate": "Thu, 05 Nov 2026 10:33:56 GMT"
-    },
-    {
-      "title": "President Xi Jinping Holds Talks with Gabonese President Brice Clotaire Oligui Nguema - \u4e2d\u534e\u4eba\u6c11\u5171\u548c\u56fd\u9a7b\u7f8e\u5229\u575a\u5408\u4f17\u56fd\u5927\u4f7f\u9986",
-      "pubDate": "Fri, 06 Nov 2026 15:43:05 GMT"
-    }
-  ],
   "AI Adoption": [
-    {
-      "title": "Fortinet executive highlights security risks of AI adoption - MSSP Alert",
-      "pubDate": "Mon, 09 Nov 2026 16:45:57 GMT"
-    },
     {
       "title": "Ukraine strikes major Russian bridge with drones and missiles as aerial attacks escalate - NPR",
       "pubDate": "Tue, 17 Nov 2026 09:50:45 GMT"
@@ -1333,18 +1005,8 @@
   ],
   "Jeff Bezos": [
     {
-      "title": "Bezos Earth Fund backs The Yield Lab Institute\u2019s beef, dairy innovation platform - FeedNavigator.com",
-      "pubDate": "Wed, 11 Nov 2026 15:46:31 GMT"
-    },
-    {
       "title": "Jeff Bezos' ex-wife MacKenzie Scott donates another $12.5 million to Georgia nonprofits, helping students - The Times of India",
       "pubDate": "Tue, 24 Nov 2026 06:41:00 GMT"
-    }
-  ],
-  "Susan Collins": [
-    {
-      "title": "How Troy Jackson beat the odds to defeat Susan Collins - Portland Press Herald - Maine Sunday Telegram",
-      "pubDate": "Thu, 05 Nov 2026 00:55:57 GMT"
     }
   ],
   "North America": [
@@ -1363,10 +1025,6 @@
   ],
   "Earthquakes": [
     {
-      "title": "2.2 magnitude earthquake struck close to Cloverdale, CA on Nov. 7 - Sacramento Bee",
-      "pubDate": "Sat, 07 Nov 2026 13:26:42 GMT"
-    },
-    {
       "title": "3.8 magnitude earthquake recorded close to San Clemente Is. (NW tip), CA on Nov. 17 - Sacramento Bee",
       "pubDate": "Wed, 18 Nov 2026 05:44:06 GMT"
     },
@@ -1377,23 +1035,11 @@
   ],
   "New York State": [
     {
-      "title": "Mass rally across New York state planned in push for sentencing reform bills seeking to shorten time inmates serve - amNewYork",
-      "pubDate": "Fri, 06 Nov 2026 20:45:01 GMT"
-    },
-    {
-      "title": "AI testing facility to be opened in New York State, Gov. Hochul says - Newsday",
-      "pubDate": "Tue, 10 Nov 2026 16:52:11 GMT"
-    },
-    {
       "title": "The Next Way to Talk to A.I. Might Be Not Talking at All - The New York Times",
       "pubDate": "Tue, 01 Dec 2026 10:03:57 GMT"
     }
   ],
   "West Bank": [
-    {
-      "title": "Israeli Forces Invade West Bank Communities - - IMEMC News",
-      "pubDate": "Sat, 07 Nov 2026 10:16:47 GMT"
-    },
     {
       "title": "Israeli forces launch West Bank settlements operation after church attacks - Al Jazeera",
       "pubDate": "Wed, 02 Dec 2026 07:45:46 GMT"
@@ -1405,23 +1051,11 @@
   ],
   "Lebanon": [
     {
-      "title": "Israel builds 90km network of military roads across southern Lebanon - Al Jazeera",
-      "pubDate": "Sat, 07 Nov 2026 16:36:13 GMT"
-    },
-    {
       "title": "Australia, Canada, Japan, UK, US reaffirm support for Lebanon's sovereignty - Anadolu Ajans\u0131",
       "pubDate": "Wed, 25 Nov 2026 11:33:18 GMT"
     }
   ],
   "Hedge Funds": [
-    {
-      "title": "Hedge Funds Wield New Tactic to Fight Private Equity Deal Prices - Bloomberg.com",
-      "pubDate": "Mon, 09 Nov 2026 12:00:00 GMT"
-    },
-    {
-      "title": "Hedge funds cut equity risk at fastest pace in a decade amid AI selloff - Hedgeweek",
-      "pubDate": "Wed, 11 Nov 2026 10:03:32 GMT"
-    },
     {
       "title": "Chinese Hedge Funds Suffered Double-Digit Losses from AI Rout - Bloomberg.com",
       "pubDate": "Tue, 17 Nov 2026 07:00:00 GMT"
@@ -1429,18 +1063,6 @@
     {
       "title": "Bruised and Broadening \u2014 Hedge Funds Retreat From the AI Trade - The Dark Side Of The Boom",
       "pubDate": "Sun, 22 Nov 2026 06:02:14 GMT"
-    }
-  ],
-  "Oceans": [
-    {
-      "title": "The Ocean Cleanup join forces for cleaner oceans and sustainable tourism - The Ocean Cleanup",
-      "pubDate": "Fri, 06 Nov 2026 10:38:04 GMT"
-    }
-  ],
-  "AI Risk": [
-    {
-      "title": "Top UK Regulator Says Banks Are Trimming AI Risk as Alarm Grows - Bloomberg.com",
-      "pubDate": "Tue, 10 Nov 2026 09:19:01 GMT"
     }
   ],
   "Boeing": [
@@ -1451,10 +1073,6 @@
   ],
   "Python": [
     {
-      "title": "SpatialData: Spatial Omics Framework Python Guide - CASRAI",
-      "pubDate": "Sat, 07 Nov 2026 15:24:17 GMT"
-    },
-    {
       "title": "Advanced RAG with Python: Foundations and Documents Preparation - devmio",
       "pubDate": "Mon, 23 Nov 2026 10:11:04 GMT"
     },
@@ -1464,10 +1082,6 @@
     }
   ],
   "Bond Market": [
-    {
-      "title": "Nigeria proposes regional bond market reforms to spur cross-border investments - Reuters",
-      "pubDate": "Tue, 10 Nov 2026 11:21:43 GMT"
-    },
     {
       "title": "Aave\u2019s $6 million tokenized bond market exposes a mismatch between DeFi and traditional finance - CryptoSlate",
       "pubDate": "Wed, 25 Nov 2026 09:30:56 GMT"
@@ -1487,35 +1101,17 @@
   ],
   "BlackRock": [
     {
-      "title": "BlackRock favors emerging market equities as AI investment enters a new phase - Citywire",
-      "pubDate": "Wed, 11 Nov 2026 13:44:30 GMT"
-    },
-    {
       "title": "BlackRock Said Bitcoin Moves Against AI Stocks: Then Both Crashed Together - 24/7 Wall St.",
       "pubDate": "Sat, 21 Nov 2026 13:33:00 GMT"
     }
   ],
   "The Moon": [
     {
-      "title": "China lays out plans to land astronauts on the moon 'before 2030.' Can NASA still win this race? - Space",
-      "pubDate": "Thu, 05 Nov 2026 13:00:00 GMT"
-    },
-    {
       "title": "China and the US are racing to put astronauts on the moon \u2013 who will win? - New Scientist",
       "pubDate": "Fri, 04 Dec 2026 09:02:03 GMT"
     }
   ],
-  "Palestine": [
-    {
-      "title": "Today\u2019s Headlines: Gaza Floods Displace Families | Tanker Mine Strikes | Strength in Gaza - Palestine Chronicle",
-      "pubDate": "Sun, 08 Nov 2026 10:07:30 GMT"
-    }
-  ],
   "South America": [
-    {
-      "title": "Pope Leo starts South America 'homecoming' tour a month after lung surgery - Reuters",
-      "pubDate": "Fri, 06 Nov 2026 04:03:00 GMT"
-    },
     {
       "title": "Feature: Chancay Port boosts South America-Asia links 2 years on - Xinhua",
       "pubDate": "Wed, 18 Nov 2026 04:00:30 GMT"
@@ -1525,33 +1121,7 @@
       "pubDate": "Mon, 23 Nov 2026 12:39:23 GMT"
     }
   ],
-  "US Department of Energy": [
-    {
-      "title": "New US Department of Energy Consortium Advances SI-Driven Battery Manufacturing to Strengthen the Country\u2019s Competitiveness - Batteries News",
-      "pubDate": "Fri, 06 Nov 2026 00:24:01 GMT"
-    }
-  ],
-  "Federal Reserve": [
-    {
-      "title": "Goldman Sachs Cuts Gold Price Forecasts as Hawkish Federal Reserve Weighs on Demand - Yahoo Finance",
-      "pubDate": "Sat, 07 Nov 2026 14:51:46 GMT"
-    }
-  ],
-  "Human Brain": [
-    {
-      "title": "\u2018Alien-cortical\u2019 mice: Can human brain cells grow inside animals? - Al Jazeera",
-      "pubDate": "Sat, 07 Nov 2026 06:06:04 GMT"
-    }
-  ],
   "Ukraine": [
-    {
-      "title": "Inside the Operation That Helped Ukraine Turn the Tables - The New York Times",
-      "pubDate": "Sat, 07 Nov 2026 10:01:41 GMT"
-    },
-    {
-      "title": "US-led peace talks for Russia and Ukraine will look at security guarantees for both sides - AP News",
-      "pubDate": "Mon, 09 Nov 2026 09:17:00 GMT"
-    },
     {
       "title": "Ukraine damages Putin\u2019s prized Crimea bridge as Zelenskyy lauds \u2018unprecedented operation\u2019 - CNBC",
       "pubDate": "Tue, 17 Nov 2026 11:05:20 GMT"
@@ -1567,29 +1137,11 @@
   ],
   "Satellites": [
     {
-      "title": "NASA Satellites Reveal the Changing Face of Antarctica\u2019s Icy Skull-Shaped Island - Discover Magazine",
-      "pubDate": "Sat, 07 Nov 2026 15:02:26 GMT"
-    },
-    {
       "title": "Google taps Blue Origin to launch AI satellites into orbit - USA Today",
       "pubDate": "Fri, 20 Nov 2026 14:32:00 GMT"
     }
   ],
-  "Trump Administration": [
-    {
-      "title": "Republican Sen. Ron Johnson accuses Trump administration of corruption - The Washington Post",
-      "pubDate": "Sun, 08 Nov 2026 07:00:00 GMT"
-    },
-    {
-      "title": "Trump Administration Deepens Interagency Collaboration to Protect the Nation's Skies From Unmanned Threats - U.S. Department of War (.gov)",
-      "pubDate": "Mon, 09 Nov 2026 14:40:37 GMT"
-    }
-  ],
   "SpaceX": [
-    {
-      "title": "AI Power Stocks Just Fell 6.3% to 9.3% on Financing Fears. SpaceX Just Said New Compute Pays Back in Under a Year. - Yahoo Finance",
-      "pubDate": "Sun, 08 Nov 2026 14:55:00 GMT"
-    },
     {
       "title": "SpaceX sends classified US spy satellites to orbit in early-morning launch from California coast (video) - Space",
       "pubDate": "Sun, 22 Nov 2026 16:05:33 GMT"
@@ -1605,60 +1157,6 @@
     {
       "title": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say - CBC",
       "pubDate": "Sun, 06 Dec 2026 09:00:00 GMT"
-    }
-  ],
-  "United States Constitution": [
-    {
-      "title": "\"Congress will investigate\": Nvidia CEO Jensen Huang faces probe over alleged Chinese spy ties - Axios",
-      "pubDate": "Sun, 08 Nov 2026 12:22:51 GMT"
-    }
-  ],
-  "Energy Storage": [
-    {
-      "title": "The next wave of energy storage capacity is already on the grid - Utility Dive",
-      "pubDate": "Mon, 09 Nov 2026 10:03:37 GMT"
-    }
-  ],
-  "Green Energy": [
-    {
-      "title": "Fossil fuel emissions are down in 2026. Green energy isn\u2019t the reason - Science News",
-      "pubDate": "Tue, 10 Nov 2026 01:00:00 GMT"
-    }
-  ],
-  "Dell Technologies": [
-    {
-      "title": "Applied Materials vs. Dell Technologies: Comparing Stable vs. Accelerating Revenue Between These Artificial Intelligence Companies - Yahoo Finance",
-      "pubDate": "Tue, 10 Nov 2026 03:45:00 GMT"
-    }
-  ],
-  "Autonomous Vehicles": [
-    {
-      "title": "CoreWeave Cloud to power Wayve's AI Driver training in deployment of autonomous vehicles - ROI-NJ",
-      "pubDate": "Tue, 10 Nov 2026 10:26:38 GMT"
-    }
-  ],
-  "Olympics": [
-    {
-      "title": "LA Olympics 2028 Track And Field Qualification Standards, Rules And Key Dates Revealed - FloTrack",
-      "pubDate": "Tue, 10 Nov 2026 16:35:56 GMT"
-    }
-  ],
-  "Computing": [
-    {
-      "title": "Purdue to Bring Google TPUs to Campus Research Computing - HPCwire",
-      "pubDate": "Wed, 11 Nov 2026 09:13:02 GMT"
-    }
-  ],
-  "Chris Murphy": [
-    {
-      "title": "Scanlon, Blumenthal speak with Chris Murphy as he recovers from stroke - Hartford Courant",
-      "pubDate": "Wed, 11 Nov 2026 10:32:09 GMT"
-    }
-  ],
-  "Abdul El-Sayed": [
-    {
-      "title": "Michigan Democrat Abdul El-Sayed launches Habibi PAC days after securing seat in Senate - The Jerusalem Post",
-      "pubDate": "Wed, 11 Nov 2026 12:17:33 GMT"
     }
   ],
   "Private Equity": [
