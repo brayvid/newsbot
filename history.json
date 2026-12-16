@@ -61,6 +61,10 @@
     {
       "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips - CNBC",
       "pubDate": "Thu, 10 Dec 2026 06:46:01 GMT"
+    },
+    {
+      "title": "China\u2019s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans - WSJ",
+      "pubDate": "Wed, 16 Dec 2026 10:50:00 GMT"
     }
   ],
   "AI Safety": [
@@ -193,6 +197,10 @@
     {
       "title": "NASA call invites industry to develop nuclear reactor on the Moon - Innovation News Network",
       "pubDate": "Tue, 24 Nov 2026 11:20:07 GMT"
+    },
+    {
+      "title": "NASA, Energy Department hit by AI-powered cyberattacks - NewsNation",
+      "pubDate": "Wed, 16 Dec 2026 03:56:13 GMT"
     }
   ],
   "Cyberattack": [
@@ -765,6 +773,10 @@
     {
       "title": "The EV Bubble Burst After Rivian\u2019s IPO. Could Anthropic Trigger a Similar Collapse in AI Stocks? - Barchart.com",
       "pubDate": "Thu, 26 Nov 2026 12:30:03 GMT"
+    },
+    {
+      "title": "Are Tesla & Rivian Competing for the Same Pie or Growing the Pie Party? - CleanTechnica",
+      "pubDate": "Wed, 16 Dec 2026 01:41:47 GMT"
     }
   ],
   "Texas": [
@@ -1097,6 +1109,10 @@
     {
       "title": "Companies that use AI for advertisements could lose out on business from Gen Z [column] - LancasterOnline",
       "pubDate": "Sat, 12 Dec 2026 09:30:00 GMT"
+    },
+    {
+      "title": "Meta\u2019s Big Data Center Push Is Off to a Rocky Start - WIRED",
+      "pubDate": "Wed, 16 Dec 2026 11:45:00 GMT"
     }
   ],
   "Jeff Bezos": [
@@ -2143,6 +2159,24 @@
     {
       "title": "AI Cryptography Discoveries Put Renewed Focus on Quantum-Safe Security Plans - Campus Technology",
       "pubDate": "Tue, 15 Dec 2026 17:44:58 GMT"
+    }
+  ],
+  "Trump Administration": [
+    {
+      "title": "Attorney General Jones Wins Case Against Trump Administration, Protecting Billions of Dollars in Federal Emergency Services Funding - Office of the Attorney General of Virginia",
+      "pubDate": "Wed, 16 Dec 2026 11:03:37 GMT"
+    }
+  ],
+  "Palmer Luckey": [
+    {
+      "title": "Palmer Luckey's startup wants to become a trillion-dollar bank - Yahoo Finance",
+      "pubDate": "Wed, 16 Dec 2026 11:30:00 GMT"
+    }
+  ],
+  "Superconductors": [
+    {
+      "title": "Chemical clue leads custom AI model to new family of superconductors - Phys.org",
+      "pubDate": "Wed, 16 Dec 2026 10:00:04 GMT"
     }
   ]
 }
