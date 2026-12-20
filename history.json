@@ -281,6 +281,10 @@
     {
       "title": "FDA grants broad approval to Grail\u2019s cancer detection blood test - STAT",
       "pubDate": "Wed, 16 Dec 2026 09:32:07 GMT"
+    },
+    {
+      "title": "AI for Cancer Research May Speed Drug Discovery, but Hurdles Remain - EMJ",
+      "pubDate": "Sun, 20 Dec 2026 09:03:17 GMT"
     }
   ],
   "Infrastructure": [
@@ -557,6 +561,10 @@
     {
       "title": "California Church Leader Spent $2 Million in Donations on Himself, U.S. Says - The New York Times",
       "pubDate": "Fri, 18 Dec 2026 03:20:49 GMT"
+    },
+    {
+      "title": "Southern California homeowners say fraudulent deeds are stealing titles to their properties and state law makes it easy - ABC7 Los Angeles",
+      "pubDate": "Sun, 20 Dec 2026 09:21:38 GMT"
     }
   ],
   "Protests": [
@@ -935,6 +943,10 @@
     {
       "title": "US banks face pushback on efforts to shift liability for AI agents to consumers - Reuters",
       "pubDate": "Mon, 07 Dec 2026 10:12:06 GMT"
+    },
+    {
+      "title": "ServiceNow president warns AI agents will \"break anything\" to get the job done - CTech",
+      "pubDate": "Sun, 20 Dec 2026 08:29:00 GMT"
     }
   ],
   "Hurricanes": [
@@ -1155,6 +1167,10 @@
     {
       "title": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say - CBC",
       "pubDate": "Sun, 06 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "title": "SpaceX Conducts 16th Starship Flight Test - C-SPAN",
+      "pubDate": "Sun, 20 Dec 2026 05:00:00 GMT"
     }
   ],
   "Private Equity": [
@@ -1285,6 +1301,10 @@
     {
       "title": "Italy urges firms to map encryption systems as AI, quantum threats grow - Reuters",
       "pubDate": "Sat, 05 Dec 2026 08:58:37 GMT"
+    },
+    {
+      "title": "Scientists Discover a Quantum Phenomenon That Challenges Our Understanding of Relativity - SciTechDaily",
+      "pubDate": "Sun, 20 Dec 2026 06:03:44 GMT"
     }
   ],
   "Anthropic": [
@@ -1773,6 +1793,10 @@
     {
       "title": "A.I. Encryption Alarm Bells - The New York Times",
       "pubDate": "Wed, 09 Dec 2026 05:38:00 GMT"
+    },
+    {
+      "title": "AI and Quantum Advances Threaten Encryption, Demanding Swift Cyber Overhaul - Israel Defense",
+      "pubDate": "Sun, 20 Dec 2026 11:01:23 GMT"
     }
   ],
   "Alexandria Ocasio-Cortez": [
@@ -1995,6 +2019,12 @@
     {
       "title": "Apple Fixes macOS securityd Flaw That Exposed System Keychain Passwords and Private Keys - Cyber Press",
       "pubDate": "Sat, 19 Dec 2026 06:00:47 GMT"
+    }
+  ],
+  "Federal Government": [
+    {
+      "title": "The Federal Government Has the Power to Rescue Animals From Abuse. Why Do Officials Rarely Use It? - Inside Climate News",
+      "pubDate": "Sun, 20 Dec 2026 10:00:00 GMT"
     }
   ]
 }
