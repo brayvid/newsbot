@@ -159,6 +159,10 @@
     {
       "title": "AWS support powers Cornell health and climate research - Cornell Chronicle",
       "pubDate": "Fri, 18 Dec 2026 16:26:00 GMT"
+    },
+    {
+      "title": "Climate change and a super El Ni\u00f1o are bringing deadly drought to Central America - Los Angeles Times",
+      "pubDate": "Sun, 20 Dec 2026 11:00:00 GMT"
     }
   ],
   "Drones": [
@@ -339,6 +343,10 @@
     {
       "title": "North Korea fires ballistic missile into sea in third weapons test this week - NBC News",
       "pubDate": "Wed, 16 Dec 2026 13:46:51 GMT"
+    },
+    {
+      "title": "North Korea moves stolen crypto in minutes, but cashing out still takes months - Crypto Briefing",
+      "pubDate": "Sun, 20 Dec 2026 15:09:03 GMT"
     }
   ],
   "NVIDIA": [
@@ -417,12 +425,20 @@
     {
       "title": "AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos - SecurityWeek",
       "pubDate": "Mon, 23 Nov 2026 12:16:20 GMT"
+    },
+    {
+      "title": "AI-Enabled Hacking Surges 91-Fold in Four Months; JPMorgan Moves Up Post-Quantum Cryptography Transition - BigGo Finance",
+      "pubDate": "Sun, 20 Dec 2026 09:05:00 GMT"
     }
   ],
   "Iran War": [
     {
       "title": "Strait of Hormuz attacks have increased to highest level since Iran war began - ABC News - Breaking News, Latest News and Videos",
       "pubDate": "Sat, 21 Nov 2026 11:15:00 GMT"
+    },
+    {
+      "title": "This Year\u2019s Biggest News Stories, From Artificial Intelligence to the Iran War to America\u2019s 250th, as Told by WSJ - WSJ",
+      "pubDate": "Sun, 20 Dec 2026 15:06:59 GMT"
     }
   ],
   "Science": [
@@ -583,6 +599,10 @@
     {
       "title": "Video: Far-Right Party\u2019s Win Prompts Protests Across Germany - The New York Times",
       "pubDate": "Wed, 09 Dec 2026 08:50:36 GMT"
+    },
+    {
+      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+      "pubDate": "Sun, 20 Dec 2026 16:56:44 GMT"
     }
   ],
   "Apple": [
@@ -2025,6 +2045,18 @@
     {
       "title": "The Federal Government Has the Power to Rescue Animals From Abuse. Why Do Officials Rarely Use It? - Inside Climate News",
       "pubDate": "Sun, 20 Dec 2026 10:00:00 GMT"
+    }
+  ],
+  "US Congress": [
+    {
+      "title": "US Congress approves major overhaul of college sports - Anadolu Ajans\u0131",
+      "pubDate": "Sun, 20 Dec 2026 17:03:45 GMT"
+    }
+  ],
+  "Immigration": [
+    {
+      "title": "ICE Officers Reveal Sweeping Discretion in Immigration Stops, Arrests During Federal Court Hearing - Davis Vanguard",
+      "pubDate": "Sun, 20 Dec 2026 12:25:00 GMT"
     }
   ]
 }
