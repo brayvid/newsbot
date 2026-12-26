@@ -191,12 +191,20 @@
     {
       "title": "NASA working to fix faulty cooling unit on the International Space Station - Space",
       "pubDate": "Tue, 22 Dec 2026 02:49:33 GMT"
+    },
+    {
+      "title": "NASA\u2019s Artemis II crew zipped by the moon and captured our hearts on Earth - Dallas News",
+      "pubDate": "Sat, 26 Dec 2026 11:33:39 GMT"
     }
   ],
   "Cyberattack": [
     {
       "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores - NPR",
       "pubDate": "Tue, 15 Dec 2026 09:30:15 GMT"
+    },
+    {
+      "title": "Orlando Health confirms AI-powered ARTEX cyberattack - BleepingComputer",
+      "pubDate": "Sat, 26 Dec 2026 16:49:38 GMT"
     }
   ],
   "Canada": [
@@ -531,6 +539,10 @@
     {
       "title": "Southern California homeowners say fraudulent deeds are stealing titles to their properties and state law makes it easy - ABC7 Los Angeles",
       "pubDate": "Sun, 20 Dec 2026 09:21:38 GMT"
+    },
+    {
+      "title": "Winter storm disrupts holiday travel across Northern California - San Francisco Chronicle",
+      "pubDate": "Sat, 26 Dec 2026 17:34:15 GMT"
     }
   ],
   "Protests": [
@@ -573,6 +585,10 @@
     {
       "title": "Dad and 14-Year-Old Son Died in Fiery Crash After Tesla Doors Wouldn\u2019t Open, Lawsuit Alleges - People.com",
       "pubDate": "Mon, 21 Dec 2026 02:56:01 GMT"
+    },
+    {
+      "title": "Tesla gears up for UK household energy launch - The Telegraph",
+      "pubDate": "Sat, 26 Dec 2026 12:00:00 GMT"
     }
   ],
   "Business": [
@@ -749,6 +765,10 @@
     {
       "title": "DayOne Plans \u20ac5 Billion Data Center Investment in Portugal - Bloomberg",
       "pubDate": "Mon, 07 Dec 2026 16:26:49 GMT"
+    },
+    {
+      "title": "U.S. Steel Announces $475 Million Investment in Gary Works - The Chicago Crusader",
+      "pubDate": "Sat, 26 Dec 2026 06:42:51 GMT"
     }
   ],
   "Cryptocurrency": [
@@ -869,6 +889,10 @@
     {
       "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Lee News Central",
       "pubDate": "Fri, 25 Dec 2026 14:30:00 GMT"
+    },
+    {
+      "title": "AI Agents Impersonated an Air Force Colonel to Access DoD Systems - Yahoo",
+      "pubDate": "Sat, 26 Dec 2026 16:17:59 GMT"
     }
   ],
   "Hurricanes": [
@@ -1923,6 +1947,12 @@
     {
       "title": "Machine Learning-Assisted Multispectral, Hyperspectral, and Autofluorescence Imaging for Melanoma Detection: A Systematic Review and Diagnostic Test Accuracy Meta-Analysis - Cureus",
       "pubDate": "Sat, 26 Dec 2026 11:24:24 GMT"
+    }
+  ],
+  "Quantum Computing": [
+    {
+      "title": "We thought quantum computing was encryption\u2019s next big threat. Then came AI - Fortune",
+      "pubDate": "Sat, 26 Dec 2026 12:00:00 GMT"
     }
   ]
 }
