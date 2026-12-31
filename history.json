@@ -237,6 +237,10 @@
     {
       "title": "Orlando Health confirms AI-powered ARTEX cyberattack - BleepingComputer",
       "pubDate": "Sat, 26 Dec 2026 16:49:38 GMT"
+    },
+    {
+      "title": "After AI cyberattack, Orlando Health's medical record system moves toward recovery - WUSF",
+      "pubDate": "Thu, 31 Dec 2026 15:18:00 GMT"
     }
   ],
   "Canada": [
@@ -1205,6 +1209,10 @@
     {
       "title": "SpaceX Conducts 16th Starship Flight Test - C-SPAN",
       "pubDate": "Sun, 20 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "title": "DoD Gave SpaceX $2.84B No-Bid Deal Days Before Naming Elon Musk to New War Panel - Military.com",
+      "pubDate": "Thu, 31 Dec 2026 14:45:31 GMT"
     }
   ],
   "Private Equity": [
@@ -1243,6 +1251,10 @@
     {
       "title": "Inside India newsletter: Why frontier AI won\u2019t break India\u2019s IT industry - CNBC",
       "pubDate": "Thu, 03 Dec 2026 00:04:00 GMT"
+    },
+    {
+      "title": "Are Frontier AI Models Getting Dumber? GPT-6.3 Astra, Gemini Neon & Claude Users Report Sharp Quality Drops, With Some Evidence To Back Them Up - Wccftech",
+      "pubDate": "Thu, 31 Dec 2026 12:46:15 GMT"
     }
   ],
   "Chuck Schumer": [
@@ -1493,6 +1505,10 @@
     {
       "title": "Small business Saturday trend has big benefits for Michigan economy, group says - Michigan Public",
       "pubDate": "Sat, 28 Nov 2026 11:00:00 GMT"
+    },
+    {
+      "title": "I\u2019m a tenured economics professor with maybe the safest job in America. I\u2019m worried anyway - Fortune",
+      "pubDate": "Thu, 31 Dec 2026 13:30:00 GMT"
     }
   ],
   "US Department of Defense": [
@@ -1769,6 +1785,10 @@
     {
       "title": "AI and Quantum Advances Threaten Encryption, Demanding Swift Cyber Overhaul - Israel Defense",
       "pubDate": "Sun, 20 Dec 2026 11:01:23 GMT"
+    },
+    {
+      "title": "US authorities urge abandonment of older encryption algorithms that AI can crack - Cybersecurity Dive",
+      "pubDate": "Thu, 31 Dec 2026 13:36:46 GMT"
     }
   ],
   "Alexandria Ocasio-Cortez": [
@@ -2075,6 +2095,10 @@
     {
       "title": "Iran says 2 oil tankers exploded after hitting sea mines in Strait of Hormuz - Anadolu Ajans\u0131",
       "pubDate": "Wed, 23 Dec 2026 08:44:04 GMT"
+    },
+    {
+      "title": "At least 22 vessels attacked in Strait of Hormuz in December, maritime security report says - Anadolu Ajans\u0131",
+      "pubDate": "Thu, 31 Dec 2026 11:23:35 GMT"
     }
   ],
   "Adam Schiff": [
@@ -2193,6 +2217,12 @@
     {
       "title": "U.S. Government Urges Immediate Action on Vulnerable Encryption Algorithms and Accelerated Post-Quantum Cryptography Migration - Homeland Security Today",
       "pubDate": "Thu, 31 Dec 2026 08:43:44 GMT"
+    }
+  ],
+  "Trade War": [
+    {
+      "title": "Is the China-US Trade War About to Restart? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+      "pubDate": "Thu, 31 Dec 2026 14:43:22 GMT"
     }
   ]
 }
