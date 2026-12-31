@@ -41,6 +41,10 @@
     {
       "title": "Ukraine war briefing: Zelenskyy warns Russia planning \u2018massive\u2019 attacks before next ceasefire - The Guardian",
       "pubDate": "Sun, 27 Dec 2026 07:59:00 GMT"
+    },
+    {
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners - NPR",
+      "pubDate": "Thu, 31 Dec 2026 09:56:52 GMT"
     }
   ],
   "China": [
@@ -219,6 +223,10 @@
     {
       "title": "Space News: NASA\u2019s Hubble Telescope spots host star stripping planet\u2019s atmosphere - Lake County News,California",
       "pubDate": "Sun, 27 Dec 2026 08:36:57 GMT"
+    },
+    {
+      "title": "NASA\u2019s Artemis III Rocket Reaches Launch Pad for January Fueling Test - Clarksville Online",
+      "pubDate": "Thu, 31 Dec 2026 08:00:00 GMT"
     }
   ],
   "Cyberattack": [
@@ -521,6 +529,10 @@
     {
       "title": "Bresnahan attends White House signing of Bipartisan American Affordability and Jobs Act - The River Reporter",
       "pubDate": "Fri, 18 Dec 2026 16:47:23 GMT"
+    },
+    {
+      "title": "Column: Affordability or accountability? Congress needs to do both - Los Angeles Times",
+      "pubDate": "Thu, 31 Dec 2026 11:03:00 GMT"
     }
   ],
   "Florida": [
@@ -713,6 +725,10 @@
     {
       "title": "The Trump Tariffs, Round IV - Paul Krugman | Substack",
       "pubDate": "Sun, 29 Nov 2026 11:31:03 GMT"
+    },
+    {
+      "title": "Trump hits refined copper imports with 15% import tariff - Reuters",
+      "pubDate": "Thu, 31 Dec 2026 10:13:46 GMT"
     }
   ],
   "Environment": [
@@ -1299,6 +1315,10 @@
     {
       "title": "Scientists Discover a Quantum Phenomenon That Challenges Our Understanding of Relativity - SciTechDaily",
       "pubDate": "Sun, 20 Dec 2026 06:03:44 GMT"
+    },
+    {
+      "title": "Quantum of solace? Bitcoin\u2019s year-end rally bursts through $50,000 on cryptography hopes - MarketWatch",
+      "pubDate": "Thu, 31 Dec 2026 11:28:00 GMT"
     }
   ],
   "Anthropic": [
@@ -2039,6 +2059,10 @@
     {
       "title": "Friends of the Earth U.S. Names Kelly Sheehan VP of Climate and Biodiversity - Friends of the Earth",
       "pubDate": "Mon, 21 Dec 2026 15:58:44 GMT"
+    },
+    {
+      "title": "Protecting nature and smarter farming could cut Earth\u2019s time spent above 1.5\u00b0C of warming in half - Earth.com",
+      "pubDate": "Thu, 31 Dec 2026 06:00:00 GMT"
     }
   ],
   "Sam Altman": [
@@ -2163,6 +2187,12 @@
     {
       "title": "Fidelity International Says Hacker Accessed UK Customers\u2019 Personal Information - planadviser",
       "pubDate": "Wed, 30 Dec 2026 00:15:07 GMT"
+    }
+  ],
+  "Post-Quantum Cryptography": [
+    {
+      "title": "U.S. Government Urges Immediate Action on Vulnerable Encryption Algorithms and Accelerated Post-Quantum Cryptography Migration - Homeland Security Today",
+      "pubDate": "Thu, 31 Dec 2026 08:43:44 GMT"
     }
   ]
 }
