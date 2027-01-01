@@ -1,10 +1,6 @@
 {
   "Israel": [
     {
-      "title": "Israeli strike kills 2 Doctors Without Borders guards whom Israel claims were Hamas fighters - CBS News",
-      "pubDate": "Sat, 28 Nov 2026 12:29:21 GMT"
-    },
-    {
       "title": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government - Reuters",
       "pubDate": "Fri, 11 Dec 2026 06:54:53 GMT"
     },
@@ -18,18 +14,6 @@
     }
   ],
   "Russia": [
-    {
-      "title": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
-      "pubDate": "Sat, 28 Nov 2026 10:02:15 GMT"
-    },
-    {
-      "title": "Russia hits Ukrainian energy sites in 6 regions before EU and NATO officials meet in Kyiv - AP News",
-      "pubDate": "Mon, 30 Nov 2026 15:15:00 GMT"
-    },
-    {
-      "title": "China, Russia, U.S. to Discuss Nuclear Risk Reduction - Arms Control Association",
-      "pubDate": "Tue, 01 Dec 2026 20:13:13 GMT"
-    },
     {
       "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
       "pubDate": "Sun, 06 Dec 2026 02:08:10 GMT"
@@ -73,17 +57,7 @@
       "pubDate": "Fri, 01 Jan 2027 02:54:40 GMT"
     }
   ],
-  "AI Safety": [
-    {
-      "title": "With Becerra in the wings, Newsom moves to speed up new AI safety rules - CalMatters",
-      "pubDate": "Wed, 02 Dec 2026 01:17:09 GMT"
-    }
-  ],
   "OpenAI": [
-    {
-      "title": "Former OpenAI Employee Hints at AI Labs\u2019 Breakthrough in RSA Encryption Vulnerability - ForkLog",
-      "pubDate": "Thu, 26 Nov 2026 10:53:19 GMT"
-    },
     {
       "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B - TechCrunch",
       "pubDate": "Sat, 05 Dec 2026 00:14:47 GMT"
@@ -102,10 +76,6 @@
     }
   ],
   "Gaza": [
-    {
-      "title": "Israeli strike killed two staff outside Gaza clinic, MSF says - NBC News",
-      "pubDate": "Sat, 28 Nov 2026 09:37:49 GMT"
-    },
     {
       "title": "Gaza families face winter storms in fragile, flooded tents - Al Jazeera",
       "pubDate": "Sat, 05 Dec 2026 10:56:11 GMT"
@@ -139,10 +109,6 @@
   ],
   "Iran": [
     {
-      "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends \u2018whenever I want it\u2019 - CNBC",
-      "pubDate": "Fri, 27 Nov 2026 03:30:00 GMT"
-    },
-    {
       "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems - The Hacker News",
       "pubDate": "Thu, 03 Dec 2026 05:44:00 GMT"
     },
@@ -156,10 +122,6 @@
     }
   ],
   "Climate": [
-    {
-      "title": "Democrats Are Quietly Rewriting Their Climate Agenda - The New York Times",
-      "pubDate": "Tue, 01 Dec 2026 22:05:31 GMT"
-    },
     {
       "title": "Collapse of vital Atlantic current is \u2018existential threat\u2019, says Iceland\u2019s climate minister | Oceans - The Guardian",
       "pubDate": "Wed, 09 Dec 2026 11:15:00 GMT"
@@ -205,22 +167,12 @@
   ],
   "Terrorism": [
     {
-      "title": "Is the Risk of Iranian Retaliatory Terrorism Worth It?: News Article - Independent Institute",
-      "pubDate": "Thu, 26 Nov 2026 00:14:54 GMT"
-    },
-    {
       "title": "Ben Wallace charged with terrorism by Russian military court - Financial Times",
       "pubDate": "Thu, 24 Dec 2026 10:30:23 GMT"
     },
     {
       "title": "The Israeli attorney taking down terrorism networks one lawsuit at a time - Baltimore Sun",
       "pubDate": "Fri, 01 Jan 2027 15:38:34 GMT"
-    }
-  ],
-  "Elon Musk": [
-    {
-      "title": "Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. - The Washington Post",
-      "pubDate": "Sun, 29 Nov 2026 05:00:01 GMT"
     }
   ],
   "NASA": [
@@ -265,10 +217,6 @@
   ],
   "Canada": [
     {
-      "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant - The New York Times",
-      "pubDate": "Wed, 02 Dec 2026 16:28:19 GMT"
-    },
-    {
       "title": "Amid strains with U.S., Canada to launch its own foreign intelligence agency - The Washington Post",
       "pubDate": "Fri, 11 Dec 2026 07:15:00 GMT"
     },
@@ -278,14 +226,6 @@
     }
   ],
   "Civil Rights": [
-    {
-      "title": "Protecting Critical Infrastructure from Cyber Threats - GLOBSEC",
-      "pubDate": "Fri, 27 Nov 2026 10:32:31 GMT"
-    },
-    {
-      "title": "UConn faces new civil rights complaint after resolving one on learning communities - UConn Daily Campus",
-      "pubDate": "Tue, 01 Dec 2026 11:00:00 GMT"
-    },
     {
       "title": "A Progressive Perspective: LBJ: Our most consequential President on civil rights and poverty other than Abraham Lincoln - Trentonian",
       "pubDate": "Tue, 22 Dec 2026 14:08:56 GMT"
@@ -306,10 +246,6 @@
     }
   ],
   "Cancer": [
-    {
-      "title": "Christina Applegate\u2019s implant question exposes what breast cancer patients aren\u2019t told, and who pays for it - Fortune",
-      "pubDate": "Sun, 29 Nov 2026 11:00:00 GMT"
-    },
     {
       "title": "Maryland woman accused of faking cancer faces felony theft charges - ABC News - Breaking News, Latest News and Videos",
       "pubDate": "Thu, 03 Dec 2026 03:06:53 GMT"
@@ -345,18 +281,6 @@
   ],
   "Infrastructure": [
     {
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators - The Hacker News",
-      "pubDate": "Fri, 27 Nov 2026 06:04:00 GMT"
-    },
-    {
-      "title": "Russian strike hits factory in Chuhuiv, damaging infrastructure - Ukrinform",
-      "pubDate": "Sat, 28 Nov 2026 14:32:00 GMT"
-    },
-    {
-      "title": "3 Cybersecurity Stocks to Watch as Energy Infrastructure Threats Rise - Yahoo Finance",
-      "pubDate": "Sun, 29 Nov 2026 08:08:47 GMT"
-    },
-    {
       "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure - The Record from Recorded Future News",
       "pubDate": "Thu, 17 Dec 2026 10:45:38 GMT"
     },
@@ -385,10 +309,6 @@
   ],
   "North Korea": [
     {
-      "title": "Kim Jong Un to make first state visit to China; Beijing\u2019s role in US\u2013North Korea dialogue draws attention - \u8054\u5408\u65e9\u62a5",
-      "pubDate": "Mon, 30 Nov 2026 13:15:23 GMT"
-    },
-    {
       "title": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says - Reuters",
       "pubDate": "Fri, 04 Dec 2026 03:30:22 GMT"
     },
@@ -407,14 +327,6 @@
   ],
   "NVIDIA": [
     {
-      "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose - The New York Times",
-      "pubDate": "Wed, 02 Dec 2026 03:01:52 GMT"
-    },
-    {
-      "title": "Justice Dept. served Nvidia subpoenas related to Megaspeed, formerly run by Alice Huang - NBC News",
-      "pubDate": "Wed, 02 Dec 2026 16:37:00 GMT"
-    },
-    {
       "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
       "pubDate": "Thu, 10 Dec 2026 09:28:58 GMT"
     },
@@ -428,14 +340,6 @@
     }
   ],
   "Europe": [
-    {
-      "title": "After Cyberattacks and Bomb Threats Hit Europe, Survivalism Goes Mainstream - The New York Times",
-      "pubDate": "Thu, 26 Nov 2026 10:02:53 GMT"
-    },
-    {
-      "title": "From Comprehensive Security to Strategic Resilience: Nordic Lessons for Europe's Critical Infrastructure - GLOBSEC",
-      "pubDate": "Fri, 27 Nov 2026 10:12:27 GMT"
-    },
     {
       "title": "Europe Is On the Brink of War. Nobody Wants To Admit It. - WSJ",
       "pubDate": "Mon, 14 Dec 2026 02:31:09 GMT"
@@ -489,10 +393,6 @@
   ],
   "Science": [
     {
-      "title": "Opinion | Science Can Still Save Humanity - The New York Times",
-      "pubDate": "Mon, 30 Nov 2026 10:04:09 GMT"
-    },
-    {
       "title": "Can science re-create the Hanukkah story without divine intervention? We asked a combustion expert - Scientific American",
       "pubDate": "Sat, 05 Dec 2026 12:00:00 GMT"
     },
@@ -543,10 +443,6 @@
   ],
   "Affordability": [
     {
-      "title": "Affordability Meets the Resistance - New York Magazine",
-      "pubDate": "Wed, 02 Dec 2026 11:00:44 GMT"
-    },
-    {
       "title": "Americans across party lines hope new Congress will address affordability \u2013 poll - The Guardian",
       "pubDate": "Tue, 08 Dec 2026 11:02:00 GMT"
     },
@@ -571,10 +467,6 @@
   ],
   "Amazon": [
     {
-      "title": "Amazon's AWS unveils new software bugfinder at annual conference - Reuters",
-      "pubDate": "Tue, 01 Dec 2026 03:32:00 GMT"
-    },
-    {
       "title": "Amazon Wants to Challenge Nvidia With Its AI Chip. Is This a Winning Strategy? - Nasdaq",
       "pubDate": "Fri, 11 Dec 2026 10:06:00 GMT"
     },
@@ -584,10 +476,6 @@
     }
   ],
   "Japan": [
-    {
-      "title": "IAEA and International Laboratories Confirm Marine Monitoring Data Reported by Japan under Additional Measures - International Atomic Energy Agency",
-      "pubDate": "Tue, 01 Dec 2026 09:10:59 GMT"
-    },
     {
       "title": "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage - Reuters",
       "pubDate": "Fri, 04 Dec 2026 10:35:20 GMT"
@@ -634,10 +522,6 @@
     }
   ],
   "Protests": [
-    {
-      "title": "Desperate appeals from women on death row in Iran after protests - BBC",
-      "pubDate": "Thu, 26 Nov 2026 06:01:58 GMT"
-    },
     {
       "title": "Video: Far-Right Party\u2019s Win Prompts Protests Across Germany - The New York Times",
       "pubDate": "Wed, 09 Dec 2026 08:50:36 GMT"
@@ -709,14 +593,6 @@
   ],
   "Business": [
     {
-      "title": "I left New York after getting laid off from my tech job and moved to China at 29. I no longer want my old life back. - Business Insider",
-      "pubDate": "Sat, 28 Nov 2026 14:07:01 GMT"
-    },
-    {
-      "title": "New power dynamic emerges in Mamdani\u2019s New York as business leaders split over mayor - Crain's New York",
-      "pubDate": "Mon, 30 Nov 2026 10:30:00 GMT"
-    },
-    {
       "title": "Small business owner says Washington's minimum wage will likely introduce a \u2018breaking point\u2019 for many - KREM",
       "pubDate": "Sat, 12 Dec 2026 04:52:00 GMT"
     },
@@ -733,14 +609,6 @@
   ],
   "Layoffs": [
     {
-      "title": "Is AI Behind Disney\u2019s Layoffs? Here\u2019s How the Company Is Actually Using It - Disney Food Blog",
-      "pubDate": "Thu, 26 Nov 2026 17:12:31 GMT"
-    },
-    {
-      "title": "Amazon layoffs update: Jobs slashed before the holidays as e-commerce giant eliminates more white-collar roles - Fast Company",
-      "pubDate": "Wed, 02 Dec 2026 13:26:58 GMT"
-    },
-    {
       "title": "Corner Market Employees Face Layoffs Before Christmas - Source of the Spring",
       "pubDate": "Sun, 13 Dec 2026 12:00:15 GMT"
     },
@@ -755,14 +623,6 @@
   ],
   "Tariffs": [
     {
-      "title": "Shoppers helped pay Trump's tariffs. Now Target, Best Buy, and Kohl's are booking $387 million in refunds - Fortune",
-      "pubDate": "Fri, 27 Nov 2026 08:31:00 GMT"
-    },
-    {
-      "title": "The Trump Tariffs, Round IV - Paul Krugman | Substack",
-      "pubDate": "Sun, 29 Nov 2026 11:31:03 GMT"
-    },
-    {
       "title": "Trump hits refined copper imports with 15% import tariff - Reuters",
       "pubDate": "Thu, 31 Dec 2026 10:13:46 GMT"
     }
@@ -774,10 +634,6 @@
     }
   ],
   "Big Tech": [
-    {
-      "title": "Big Tech Is Creating AI \u2018Communities of Interest\u2019 Without Board Seats or Voting Rights - www.promarket.org",
-      "pubDate": "Fri, 27 Nov 2026 11:00:00 GMT"
-    },
     {
       "title": "Sanders invites Big Tech CEOs to testify over AI concerns - The Washington Post",
       "pubDate": "Wed, 30 Dec 2026 07:29:41 GMT"
@@ -794,10 +650,6 @@
     }
   ],
   "Rivian": [
-    {
-      "title": "The EV Bubble Burst After Rivian\u2019s IPO. Could Anthropic Trigger a Similar Collapse in AI Stocks? - Barchart.com",
-      "pubDate": "Thu, 26 Nov 2026 12:30:03 GMT"
-    },
     {
       "title": "Are Tesla & Rivian Competing for the Same Pie or Growing the Pie Party? - CleanTechnica",
       "pubDate": "Wed, 16 Dec 2026 01:41:47 GMT"
@@ -819,18 +671,8 @@
   ],
   "Corruption": [
     {
-      "title": "Russia arrests deputy aerospace commander in reported corruption case - Reuters",
-      "pubDate": "Thu, 26 Nov 2026 16:29:52 GMT"
-    },
-    {
       "title": "Voters Reject Corruption - First Things",
       "pubDate": "Fri, 11 Dec 2026 07:01:45 GMT"
-    }
-  ],
-  "Taxes": [
-    {
-      "title": "Barron\u2019s: Democrats Plan to Attack Income Inequality. Expect New Investment Taxes - Institute on Taxation and Economic Policy",
-      "pubDate": "Mon, 30 Nov 2026 17:04:23 GMT"
     }
   ],
   "Redistricting": [
@@ -864,14 +706,6 @@
     }
   ],
   "Health Care": [
-    {
-      "title": "Opinion | Health Care Is the Affordability Crisis - The New York Times",
-      "pubDate": "Mon, 30 Nov 2026 10:02:56 GMT"
-    },
-    {
-      "title": "Delaware health insurance \u2018ghost networks\u2019 delay mental health care access, new study shows - WHYY",
-      "pubDate": "Tue, 01 Dec 2026 11:32:54 GMT"
-    },
     {
       "title": "Senate passes bipartisan measure to stem health care costs - The Washington Post",
       "pubDate": "Mon, 21 Dec 2026 06:15:00 GMT"
@@ -919,10 +753,6 @@
   ],
   "Kim Jong Un": [
     {
-      "title": "China rolls out red carpet for Kim Jong Un state visit as North Korea cements its status as a nuclear power - CBS News",
-      "pubDate": "Tue, 01 Dec 2026 10:43:59 GMT"
-    },
-    {
       "title": "Kim Jong Un Heads Home After State Visit to China, Yonhap Says - Bloomberg.com",
       "pubDate": "Thu, 03 Dec 2026 10:31:00 GMT"
     },
@@ -933,29 +763,17 @@
   ],
   "Asia": [
     {
-      "title": "The world is turning East: Why Central Asia could shape the future of global power - EU Reporter",
-      "pubDate": "Tue, 01 Dec 2026 08:19:17 GMT"
-    },
-    {
       "title": "Asia\u2019s stock markets plunge as AI, interest rate fears rattle investors - Al Jazeera",
       "pubDate": "Fri, 11 Dec 2026 08:05:09 GMT"
     }
   ],
   "NATO": [
     {
-      "title": "Opinion | Russian missiles hit Poland. NATO should shoot down the next ones. - The Washington Post",
-      "pubDate": "Mon, 30 Nov 2026 11:33:24 GMT"
-    },
-    {
       "title": "NATO Tests Defenses Against Russian-Style Cyberattacks in Largest-Ever Exercise With 1,800 Participants - Kyiv Post",
       "pubDate": "Mon, 07 Dec 2026 09:34:15 GMT"
     }
   ],
   "Money": [
-    {
-      "title": "Privileged Governance Account Drains $5.72M USDT From POTS Money IBS Pool on BNB Chain: 8 outlets compared - NewsCord",
-      "pubDate": "Sun, 29 Nov 2026 11:21:00 GMT"
-    },
     {
       "title": "White House is using TikTok settlement money to pay for Trump\u2019s DC construction projects - CNN",
       "pubDate": "Mon, 07 Dec 2026 03:14:00 GMT"
@@ -970,10 +788,6 @@
     }
   ],
   "Data Centers": [
-    {
-      "title": "Data centers\u2019 electricity use is soaring \u2014 especially in these states - Nevada Current",
-      "pubDate": "Fri, 27 Nov 2026 10:04:23 GMT"
-    },
     {
       "title": "One Trick to Make Data Centers Run Cleaner: Hot Bricks - Mother Jones",
       "pubDate": "Sat, 05 Dec 2026 12:32:05 GMT"
@@ -998,10 +812,6 @@
     }
   ],
   "Pope Leo XIV": [
-    {
-      "title": "This is Pope Leo XIV\u2019s prayer intention for the month of December - EWTN News",
-      "pubDate": "Tue, 01 Dec 2026 16:40:00 GMT"
-    },
     {
       "title": "Pope Leo XIV to visit Croatia and Slovenia in May - Brussels Signal",
       "pubDate": "Mon, 07 Dec 2026 11:25:28 GMT"
@@ -1073,14 +883,6 @@
   ],
   "AI Adoption": [
     {
-      "title": "OpenAI Says Amateur Astronomers Used Codex and Astra to Spot Possible Exoplanets - TechRepublic",
-      "pubDate": "Fri, 27 Nov 2026 10:39:59 GMT"
-    },
-    {
-      "title": "How Israel is fast-tracking data centres in bid to become \u2018AI superpower\u2019 - Al Jazeera",
-      "pubDate": "Sat, 28 Nov 2026 07:26:51 GMT"
-    },
-    {
       "title": "European carmakers turn to AI agents to match China's speed in car development - Startup Fortune",
       "pubDate": "Mon, 07 Dec 2026 13:56:36 GMT"
     },
@@ -1123,19 +925,11 @@
   ],
   "New York State": [
     {
-      "title": "The Next Way to Talk to A.I. Might Be Not Talking at All - The New York Times",
-      "pubDate": "Tue, 01 Dec 2026 10:03:57 GMT"
-    },
-    {
       "title": "NYC, New York State increase mosque security after Milwaukee attack - SILive.com",
       "pubDate": "Sat, 12 Dec 2026 16:28:00 GMT"
     }
   ],
   "West Bank": [
-    {
-      "title": "Israeli forces launch West Bank settlements operation after church attacks - Al Jazeera",
-      "pubDate": "Wed, 02 Dec 2026 07:45:46 GMT"
-    },
     {
       "title": "Israel re-arrests Palestinian leader Khalida Jarrar in sweeping West Bank crackdown - Middle East Eye",
       "pubDate": "Wed, 09 Dec 2026 12:58:00 GMT"
@@ -1177,12 +971,6 @@
     {
       "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws - The Hacker News",
       "pubDate": "Thu, 10 Dec 2026 17:43:00 GMT"
-    }
-  ],
-  "Caltech": [
-    {
-      "title": "Caltech Launches OCO Science Applications and Partnerships Center - Caltech",
-      "pubDate": "Tue, 01 Dec 2026 17:32:07 GMT"
     }
   ],
   "Broadcom": [
@@ -1231,14 +1019,6 @@
   ],
   "SpaceX": [
     {
-      "title": "Elon Musk Says Every American Child Will Receive Two SpaceX Shares\u2014Here\u2019s When - Forbes",
-      "pubDate": "Thu, 26 Nov 2026 08:57:00 GMT"
-    },
-    {
-      "title": "US authorizes SpaceX to deploy 1 million satellites for AI data centers in space - CNN",
-      "pubDate": "Thu, 26 Nov 2026 12:20:55 GMT"
-    },
-    {
       "title": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say - CBC",
       "pubDate": "Sun, 06 Dec 2026 09:00:00 GMT"
     },
@@ -1256,10 +1036,6 @@
     }
   ],
   "Private Equity": [
-    {
-      "title": "AI Pricing Questions Slow Private Equity Talks With U.S. Law Firms - JD Supra",
-      "pubDate": "Wed, 02 Dec 2026 17:45:19 GMT"
-    },
     {
       "title": "Watchdog Warns Over Private Equity\u2019s Push Into Auditing Firms - Bloomberg.com",
       "pubDate": "Mon, 14 Dec 2026 07:00:00 GMT"
@@ -1285,10 +1061,6 @@
   ],
   "Frontier AI": [
     {
-      "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models - Decrypt",
-      "pubDate": "Tue, 01 Dec 2026 18:06:51 GMT"
-    },
-    {
       "title": "Inside India newsletter: Why frontier AI won\u2019t break India\u2019s IT industry - CNBC",
       "pubDate": "Thu, 03 Dec 2026 00:04:00 GMT"
     },
@@ -1297,41 +1069,13 @@
       "pubDate": "Thu, 31 Dec 2026 12:46:15 GMT"
     }
   ],
-  "Chuck Schumer": [
-    {
-      "title": "Mark Ruffalo clipped Chuck Schumer's quote, and kept the old antisemitic trope - opinion - The Jerusalem Post",
-      "pubDate": "Sat, 28 Nov 2026 00:56:32 GMT"
-    }
-  ],
   "US Supreme Court": [
     {
       "title": "Fort Hood shooter asks US Supreme Court to halt execution - Reuters",
       "pubDate": "Thu, 03 Dec 2026 09:54:15 GMT"
     }
   ],
-  "MAGA": [
-    {
-      "title": "Elon Musk can afford a little MAGA amnesia - Al Jazeera",
-      "pubDate": "Sat, 28 Nov 2026 06:58:56 GMT"
-    }
-  ],
   "Health": [
-    {
-      "title": "Mindfulness linked to healthier social media use, better mental health: study - The Hindu",
-      "pubDate": "Thu, 26 Nov 2026 15:33:53 GMT"
-    },
-    {
-      "title": "Here are some health AI conversation starters for the holidays - STAT",
-      "pubDate": "Fri, 27 Nov 2026 14:58:41 GMT"
-    },
-    {
-      "title": "I'm an American living in Germany. Here are 3 things I love and 3 things I don't about the healthcare system. - Business Insider",
-      "pubDate": "Sat, 28 Nov 2026 16:42:00 GMT"
-    },
-    {
-      "title": "\u2018I was in fear\u2019: Why maternal mental health screenings aren\u2019t working for many California moms - CalMatters",
-      "pubDate": "Tue, 01 Dec 2026 13:00:00 GMT"
-    },
     {
       "title": "How A Wooden Bench And 14 Grandmothers Helped Transform Mental Health Care - Health Policy Watch",
       "pubDate": "Sat, 05 Dec 2026 14:53:34 GMT"
@@ -1345,17 +1089,7 @@
       "pubDate": "Wed, 16 Dec 2026 11:40:32 GMT"
     }
   ],
-  "Forecasting": [
-    {
-      "title": "How AI weather forecasting is helping China\u2019s data centres cut electricity costs - South China Morning Post",
-      "pubDate": "Tue, 01 Dec 2026 22:22:05 GMT"
-    }
-  ],
   "Quantum": [
-    {
-      "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies - Science Daily",
-      "pubDate": "Sun, 29 Nov 2026 11:28:44 GMT"
-    },
     {
       "title": "NSA warns quantum computing, AI capable of exploiting current encryption systems to access sensitive information - American Hospital Association",
       "pubDate": "Fri, 04 Dec 2026 14:54:33 GMT"
@@ -1389,10 +1123,6 @@
   ],
   "US Air Force": [
     {
-      "title": "US Air Force plans 30,000-GPU HPC and AI supercomputer - Data Center Dynamics",
-      "pubDate": "Thu, 26 Nov 2026 10:44:04 GMT"
-    },
-    {
       "title": "US Air Force Missile Built to Hunt Launchers, Jammers Clears Flight Test - The Defense Post",
       "pubDate": "Sun, 13 Dec 2026 11:14:02 GMT"
     },
@@ -1421,10 +1151,6 @@
   ],
   "Engineering": [
     {
-      "title": "SentinelOne: Why Supply Chain Attacks Now Target Engineers - Cyber Magazine",
-      "pubDate": "Wed, 02 Dec 2026 10:49:16 GMT"
-    },
-    {
       "title": "I'm 17 and never liked coding. Thanks to AI, I already have a job as an engineer. - Business Insider",
       "pubDate": "Tue, 22 Dec 2026 10:10:00 GMT"
     },
@@ -1441,35 +1167,17 @@
   ],
   "Technology": [
     {
-      "title": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually - MIT Technology Review",
-      "pubDate": "Tue, 01 Dec 2026 14:56:16 GMT"
-    },
-    {
       "title": "Job titles of the future: Neural implant trainer - MIT Technology Review",
       "pubDate": "Wed, 30 Dec 2026 10:00:00 GMT"
     }
   ],
   "GPUs": [
     {
-      "title": "Nvidia brings 200,000 GPUs to Israel in $20 billion AI infrastructure push - www.calcalistech.com",
-      "pubDate": "Mon, 30 Nov 2026 17:31:00 GMT"
-    },
-    {
       "title": "Amazon Wants to Sell Its GPUs and Rent Them Back. Read the Fine Print - HackerNoon",
       "pubDate": "Thu, 10 Dec 2026 01:40:59 GMT"
     }
   ],
-  "Mark Cuban": [
-    {
-      "title": "Mark Cuban Says AI Could Help Create the Next Trillionaire \u2014 Even If They're Working From a Basement - Benzinga",
-      "pubDate": "Wed, 02 Dec 2026 08:54:41 GMT"
-    }
-  ],
   "Medicine": [
-    {
-      "title": "People still don\u2019t have access to key HIV prevention medicine, says MSF - The Pharma Letter",
-      "pubDate": "Fri, 27 Nov 2026 12:24:41 GMT"
-    },
     {
       "title": "Epilepsy Trials Are No Longer One Protocol Fits All: The 4P Medicine Reckoning Is Coming - The Clinical Trial Vanguard",
       "pubDate": "Sun, 27 Dec 2026 08:21:22 GMT"
@@ -1511,14 +1219,6 @@
   ],
   "Walmart": [
     {
-      "title": "Walmart delivery drones are set to touch down in Los Angeles - Los Angeles Times",
-      "pubDate": "Thu, 26 Nov 2026 11:00:00 GMT"
-    },
-    {
-      "title": "Walmart Black Friday deals are live: 43 that are worth buying right now - NBC News",
-      "pubDate": "Sat, 28 Nov 2026 04:13:00 GMT"
-    },
-    {
       "title": "Canned vegetable medley sold at Walmart, Amazon recalled over wheat allergen - Fox Business",
       "pubDate": "Mon, 07 Dec 2026 02:27:28 GMT"
     },
@@ -1527,57 +1227,19 @@
       "pubDate": "Tue, 29 Dec 2026 07:31:59 GMT"
     }
   ],
-  "Deep Learning": [
-    {
-      "title": "How Hinge's deep-learning 'Most Compatible' feature actually works, and how to train it - Mashable",
-      "pubDate": "Thu, 26 Nov 2026 10:09:08 GMT"
-    },
-    {
-      "title": "Deep Learning Matches Machine Learning for Cancer Biomarkers but Leads in Targeted Panels - Bioengineer.org",
-      "pubDate": "Fri, 27 Nov 2026 11:09:05 GMT"
-    }
-  ],
   "Economics": [
-    {
-      "title": "The AI Economics Don\u2019t Add Up - Counterpunch",
-      "pubDate": "Thu, 26 Nov 2026 06:59:01 GMT"
-    },
-    {
-      "title": "Small business Saturday trend has big benefits for Michigan economy, group says - Michigan Public",
-      "pubDate": "Sat, 28 Nov 2026 11:00:00 GMT"
-    },
     {
       "title": "I\u2019m a tenured economics professor with maybe the safest job in America. I\u2019m worried anyway - Fortune",
       "pubDate": "Thu, 31 Dec 2026 13:30:00 GMT"
     }
   ],
-  "US Department of Defense": [
-    {
-      "title": "U.S. Department of Defense Wants US Automakers To Make Low Cost Drones - AutoSpies.com",
-      "pubDate": "Fri, 27 Nov 2026 13:20:20 GMT"
-    }
-  ],
   "Drone Warfare": [
-    {
-      "title": "Russian drone strikes hit Ukraine's energy, rail and civilian infrastructure, causing deaths - Euronews.com",
-      "pubDate": "Fri, 27 Nov 2026 15:16:17 GMT"
-    },
     {
       "title": "UN rights chief warns Sudan could face Ukraine-like drone warfare as arms embargo deadline nears - Anadolu Ajans\u0131",
       "pubDate": "Wed, 09 Dec 2026 11:12:13 GMT"
     }
   ],
-  "Vitalik Buterin": [
-    {
-      "title": "Vitalik Buterin warns against rushing Ethereum gas change that could break some contracts - CryptoSlate",
-      "pubDate": "Sat, 28 Nov 2026 11:00:35 GMT"
-    }
-  ],
   "Blockchain": [
-    {
-      "title": "China finalizes blockchain digital identity rules, effective March 1, 2027 - Cryptonews",
-      "pubDate": "Sat, 28 Nov 2026 09:01:33 GMT"
-    },
     {
       "title": "Binance Commits $10 Million to Post-Quantum Blockchain Security Program and Cold Wallet Migration - Quantum Computing Report",
       "pubDate": "Tue, 08 Dec 2026 05:38:52 GMT"
@@ -1591,45 +1253,13 @@
       "pubDate": "Sat, 26 Dec 2026 01:38:00 GMT"
     }
   ],
-  "World Economy": [
-    {
-      "title": "Charting the Global Economy: US Consumers Temper Spending - Bloomberg.com",
-      "pubDate": "Sat, 28 Nov 2026 10:00:00 GMT"
-    }
-  ],
-  "Finance": [
-    {
-      "title": "Bernie Sanders Says AI Is 'Greatest Threat' to US Financial System, Urges Policymakers to 'Hit The Brakes - Benzinga",
-      "pubDate": "Sun, 29 Nov 2026 06:56:42 GMT"
-    }
-  ],
   "Unemployment": [
-    {
-      "title": "Rewriting Unemployment Rules is Bad for Business and Taxpayers - The Daily Line",
-      "pubDate": "Mon, 30 Nov 2026 11:09:04 GMT"
-    },
     {
       "title": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system - Reuters",
       "pubDate": "Sat, 12 Dec 2026 00:01:42 GMT"
     }
   ],
-  "Internet Security": [
-    {
-      "title": "AI Threatens Encryption, Putting Internet Security at Risk - La Voce di New York",
-      "pubDate": "Mon, 30 Nov 2026 17:24:36 GMT"
-    }
-  ],
-  "AI Research": [
-    {
-      "title": "What to know about North Korean leader\u2019s latest visit to China - AP News",
-      "pubDate": "Tue, 01 Dec 2026 02:55:00 GMT"
-    }
-  ],
   "Startups": [
-    {
-      "title": "Forget unicorns. The AI era needs a new kind of startup: The Phoenix - Business Insider",
-      "pubDate": "Tue, 01 Dec 2026 10:00:00 GMT"
-    },
     {
       "title": "AI doctor? Startups shelling out thousands to have doctors \u2018cloned\u2019 - NewsNation",
       "pubDate": "Tue, 15 Dec 2026 02:34:41 GMT"
@@ -1637,19 +1267,11 @@
   ],
   "Republican Party": [
     {
-      "title": "The Republican Party asks the Supreme Court to endorse illegal voter purges - Vox",
-      "pubDate": "Tue, 01 Dec 2026 11:30:00 GMT"
-    },
-    {
       "title": "Lucas County Democratic and Republican parties screen nominees for new Board of Elections - WTVG",
       "pubDate": "Wed, 23 Dec 2026 00:17:00 GMT"
     }
   ],
   "Africa": [
-    {
-      "title": "Africa\u2019s Coastal Cities Are Sinking, Putting Millions of Lives at Risk - SciTechDaily",
-      "pubDate": "Tue, 01 Dec 2026 20:16:46 GMT"
-    },
     {
       "title": "Turning Solar Potential into Firm Megawatts for Africa\u2019s Expanding AI Compute Infrastructure - TechAfrica News",
       "pubDate": "Thu, 03 Dec 2026 11:34:43 GMT"
@@ -1673,36 +1295,6 @@
     {
       "title": "Rethinking How to Finance Africa\u2019s Climate Action After COP31 - orfonline.org",
       "pubDate": "Sun, 27 Dec 2026 15:16:21 GMT"
-    }
-  ],
-  "The Universe": [
-    {
-      "title": "Hundreds of black holes are revealing secrets of the universe - The Conversation",
-      "pubDate": "Wed, 02 Dec 2026 11:01:21 GMT"
-    }
-  ],
-  "Supply Chain": [
-    {
-      "title": "How is Lockheed Martin advancing orbital supply chains? - Supply Chain Digital",
-      "pubDate": "Wed, 02 Dec 2026 11:03:21 GMT"
-    }
-  ],
-  "Big Data": [
-    {
-      "title": "Chris Kelly Opinion: A British peacock in Big Data\u2019s court - Scranton Times-Tribune",
-      "pubDate": "Wed, 02 Dec 2026 10:02:22 GMT"
-    }
-  ],
-  "Ron DeSantis": [
-    {
-      "title": "See moments from Gov. Ron DeSantis speaking about property tax relief - Tallahassee Democrat",
-      "pubDate": "Wed, 02 Dec 2026 15:57:00 GMT"
-    }
-  ],
-  "Chemistry": [
-    {
-      "title": "Giulia Palermo appointed as the Dean M. Willard Chair in Chemistry - UCLA \u2013 Chemistry and Biochemistry",
-      "pubDate": "Wed, 02 Dec 2026 16:07:08 GMT"
     }
   ],
   "Lockheed Martin": [
